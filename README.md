@@ -1,5 +1,7 @@
 # Faucherium
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22115566.svg)](https://doi.org/10.5281/zenodo.22115566)
+
 **Distributional checklists of Opiliones for the countries and states of the world.**
 
 Faucherium is a living, continuously updated edition of the country-level
@@ -108,7 +110,8 @@ appropriate credit**.
 
 > Kury, A.B., Kury, I.S. & Ramos-Oliveira, A.B. (2026) *Faucherium 1.0:
 > distributional checklists of Opiliones for the countries and states of the
-> world.* Museu Nacional/UFRJ, Rio de Janeiro. https://wcolite.com/faucherium/
+> world.* Museu Nacional/UFRJ, Rio de Janeiro.
+> https://doi.org/10.5281/zenodo.22115566
 
 Underlying taxonomy and distributions derive from the **World Catalogue of
 Opiliones (WCO)**. Support: CNPq and FAPERJ.

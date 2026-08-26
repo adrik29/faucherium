@@ -3,6 +3,7 @@ message: "If you use Faucherium, please cite it as below."
 title: "Faucherium: distributional checklists of Opiliones for the countries and states of the world"
 version: "1.0"
 date-released: "2026-08-26"
+doi: "10.5281/zenodo.22115566"
 url: "https://wcolite.com/faucherium/"
 repository-code: "https://github.com/adrik29/faucherium"
 license: CC-BY-4.0
