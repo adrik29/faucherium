@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use Faucherium, please cite it as below."
+title: "Faucherium: distributional checklists of Opiliones for the countries and states of the world"
+version: "1.0"
+date-released: "2026-08-26"
+url: "https://wcolite.com/faucherium/"
+repository-code: "https://github.com/adrik29/faucherium"
+license: CC-BY-4.0
+type: dataset
+abstract: >-
+  A living, continuously updated edition of the country-level Opiliones
+  checklists of Kury, Kury & Ramos-Oliveira (2024), covering every country
+  of the world. Faucherium tracks the World Catalogue of Opiliones (WCO):
+  as the catalogue is revised, the per-country and per-state lists update
+  here. It also provides heraldic emblems for each area and a faunal
+  similarity dendrogram.
+authors:
+  - family-names: Kury
+    given-names: "Adriano Brilhante"
+    affiliation: "Museu Nacional, Universidade Federal do Rio de Janeiro (MNRJ/UFRJ)"
+    orcid: "https://orcid.org/0000-0002-8334-6204"
+  - family-names: Kury
+    given-names: "Ian Souza"
+    orcid: "https://orcid.org/0009-0004-2108-1054"
+  - family-names: Ramos-Oliveira
+    given-names: "Ana Beatriz"
+    orcid: "https://orcid.org/0000-0003-3555-3564"
+keywords:
+  - Opiliones
+  - harvestmen
+  - Arachnida
+  - checklist
+  - biogeography
+  - species distribution
+  - faunistics
+references:
+  - type: article
+    title: "Checklists of extant harvestmen (Arachnida: Opiliones) species for all the countries of the world"
+    authors:
+      - family-names: Kury
+        given-names: "Adriano Brilhante"
+      - family-names: Kury
+        given-names: "Ian Souza"
+      - family-names: Ramos-Oliveira
+        given-names: "Ana Beatriz"
+    journal: "Zootaxa"
+    volume: "5515"
+    issue: "1"
+    year: 2024
+    start: 1
+    end: 162

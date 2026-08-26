@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quem se parece com quem — Faucherium</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3eddf;--surface:#fbf8f1;--ink:#1b2a22;--ink-soft:#5c6b60;--gold:#a9782b;--gold-soft:#d8b877;--line:rgba(27,42,34,.12);--shadow:0 1px 2px rgba(27,42,34,.06),0 8px 24px rgba(27,42,34,.06)}
+html[data-tema="noite"]{--paper:#131e18;--surface:#1c2a22;--ink:#ede7d6;--ink-soft:#9db0a4;--gold:#d8b877;--gold-soft:#ebd59a;--line:rgba(237,231,214,.16);--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.28)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:1120px;margin:0 auto;padding:32px 20px 80px}
+.eyebrow{font-family:"DM Mono",monospace;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+h1{font-family:"Fraunces",serif;font-weight:600;font-size:clamp(1.9rem,4.5vw,2.8rem);margin:0;line-height:1.05}
+.sub{color:var(--ink-soft);margin:10px 0 0;max-width:72ch;font-size:.95rem}
+.toggle{background:var(--surface);border:1px solid var(--line);color:var(--ink);font-family:"DM Mono",monospace;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;padding:8px 14px;border-radius:999px;cursor:pointer;float:right}
+.tabs{display:flex;gap:10px;margin:26px 0 0;flex-wrap:wrap}
+.tab{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:12px 18px;cursor:pointer;text-align:left;font-family:"DM Sans";transition:border-color .15s}
+.tab:hover{border-color:var(--gold-soft)}
+.tab.on{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.tab .t1{display:block;font-weight:600;font-size:.9rem;color:var(--ink)}
+.tab .t2{display:block;font-family:"DM Mono",monospace;font-size:.68rem;color:var(--ink-soft);margin-top:3px}
+.metodo{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:16px 20px;margin:20px 0;font-size:.84rem;line-height:1.6;color:var(--ink-soft);max-width:82ch}
+.metodo b{color:var(--ink)}
+.metodo .mt{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.metodo p{margin:0 0 10px}.metodo p:last-child{margin:0}
+.metodo .warn{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.slid{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--gold-soft);border-radius:12px;padding:16px 20px;margin:20px 0}
+.slid .st{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.slid .row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.slid input[type=range]{flex:1;min-width:220px;accent-color:var(--gold)}
+.slid .val{font-family:"DM Mono",monospace;font-size:.85rem;color:var(--ink);white-space:nowrap}
+.slid .stat{font-family:"DM Mono",monospace;font-size:.72rem;color:var(--ink-soft);margin-top:8px}
+.slid .aviso{font-size:.8rem;margin-top:8px;line-height:1.5}
+.slid .aviso.ok{color:var(--ink-soft)}
+.slid .aviso.warn{color:#b8622f}
+.legenda{display:flex;flex-wrap:wrap;gap:11px 18px;margin:16px 0;font-family:"DM Mono",monospace;font-size:.7rem;color:var(--ink-soft)}
+.legenda span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:11px;height:11px;border-radius:50%}
+.ctrl{display:flex;gap:12px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+.ctrl input{padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-family:"DM Sans";font-size:.9rem;width:240px}
+.ctrl input:focus{outline:none;border-color:var(--gold)}
+.ctrl label{font-family:"DM Mono",monospace;font-size:.72rem;color:var(--ink-soft);display:flex;align-items:center;gap:7px;cursor:pointer}
+.ctrl .info{font-family:"DM Mono",monospace;font-size:.72rem;color:var(--ink-soft);margin-left:auto}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 12px 18px 22px;box-shadow:var(--shadow);overflow-x:auto}
+svg{display:block}
+.link{fill:none;stroke-width:1.6;stroke-linecap:round}
+.lbl{font-family:"DM Sans",sans-serif;font-size:10.5px;fill:var(--ink);cursor:pointer}
+.lbl:hover{font-weight:700}
+.lbl.hit{fill:var(--gold);font-weight:700}
+.lbl.dim{opacity:.22}
+.grid line{stroke:var(--line);stroke-dasharray:2 4}
+.axis{font-family:"DM Mono",monospace;font-size:9px;fill:var(--ink-soft)}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--paper);padding:10px 13px;border-radius:9px;font-size:.78rem;line-height:1.45;max-width:260px;opacity:0;transition:opacity .12s;z-index:9;box-shadow:0 6px 20px rgba(0,0,0,.28)}
+.tip b{color:var(--gold-soft)}
+.tip .vz{font-family:"DM Mono",monospace;font-size:.68rem;margin-top:6px;opacity:.92}
+.res{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:20px 24px;margin:20px 0;max-width:82ch}
+.res .rt{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.res h3{font-family:"Fraunces",serif;font-weight:500;font-size:1.25rem;margin:0 0 10px}
+.res p{margin:0 0 12px;font-size:.87rem;line-height:1.65;color:var(--ink-soft)}
+.res p:last-child{margin:0}.res b{color:var(--ink)}
+.res .realms{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.res .rm{font-family:"DM Mono",monospace;font-size:.7rem;padding:5px 11px;border-radius:20px;border:1px solid var(--line);display:inline-flex;gap:7px;align-items:center}
+.res .rm i{width:8px;height:8px;border-radius:50%}
+.res .destaque{background:var(--paper);border-radius:9px;padding:12px 15px;margin:12px 0;font-size:.84rem;border-left:2px solid var(--gold)}
+.res .destaque b{color:var(--gold)}
+.res .cav{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.8rem;opacity:.92}
+.voltalink{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#fff;text-decoration:none;font-weight:600;font-size:.88rem;padding:11px 20px;border-radius:10px;margin-bottom:20px;box-shadow:var(--shadow)}
+.voltalink:hover{filter:brightness(1.08)}
+html[data-tema="noite"] .voltalink{color:#131e18}
+footer{margin-top:34px;font-family:"DM Mono",monospace;font-size:.72rem;color:var(--ink-soft);line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <button class="toggle" id="btnTema">Modo noite</button>
+  <a class="voltalink" href="index.html">← Voltar ao Faucherium</a>
+  <p class="eyebrow">Faucherium · análise</p>
+  <h1>Quem se parece com quem</h1>
+  <p class="sub">Dendrograma de similaridade faunística entre as áreas do Faucherium. Elas se agrupam pelos táxons
+  que compartilham — não por geografia. Se a biogeografia tiver sinal, os continentes emergem sozinhos.</p>
+
+  <div class="metodo" id="metodo"></div>
+
+  <div class="slid">
+    <div class="st">Quantas espécies uma área precisa ter para entrar</div>
+    <p style="margin:0 0 14px;font-size:.84rem;color:var(--ink-soft);line-height:1.6;max-width:82ch">
+      Uma área com pouquíssimas espécies não diz nada confiável sobre semelhança: se um estado tem só 4 opiliões
+      conhecidos, isso reflete mais a falta de coleta do que a fauna real, e ele acaba se prendendo a qualquer ramo
+      por acaso. Por isso a árvore só admite áreas acima de um <b>mínimo de espécies compartilhadas</b> (as que ocorrem também em outra área). Esse mínimo é o que você
+      regula aqui — e ao movê-lo você vê o compromisso: <b>subir</b> deixa só as áreas bem conhecidas, árvore limpa
+      mas com menos áreas; <b>descer</b> traz áreas pobres de volta, revelando vizinhanças que o corte alto escondia,
+      ao preço de mais ruído. O padrão é <b>8</b> espécies compartilhadas — o mesmo que separava o sinal do ruído na versão original desta análise.</p>
+    <div class="row">
+      <span class="val">≥ <b id="cval">8</b> espécies compartilhadas</span>
+      <input type="range" id="corte" min="2" max="25" value="8" step="1">
+    </div>
+    <div class="stat" id="sstat"></div>
+    <div class="aviso" id="saviso"></div>
+  </div>
+
+  <div class="legenda" id="leg"></div>
+  <div class="ctrl">
+    <input id="busca" placeholder="Buscar área…">
+    <label><input type="checkbox" id="escala" checked> escala expandida</label>
+    <label id="lblcor">colorir por
+      <select id="cor" style="font-family:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font-size:.8rem">
+        <option value="cont">continente</option>
+        <option value="reino">reino biogeográfico</option>
+      </select></label>
+    <span class="info" id="info"></span>
+  </div>
+  <div class="chart"><svg id="svg"></svg></div>
+
+  <div class="res" id="res"></div>
+
+  <footer>Kury, A.B., Kury, I.S. &amp; Ramos-Oliveira, A.B. (2026) Faucherium 1.0. · Jaccard + UPGMA · Museu Nacional/UFRJ</footer>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+// ============ MOTOR DE RECÁLCULO (cliente) ============
+// Jaccard + UPGMA recalculados ao vivo conforme o corte de riqueza mínima.
+
+function jaccardMatrix(areas){
+  const n=areas.length;
+  const sets=areas.map(a=>new Set(a.t));
+  const D=Array.from({length:n},()=>new Float64Array(n));
+  for(let i=0;i<n;i++){
+    const si=sets[i];
+    for(let j=i+1;j<n;j++){
+      const sj=sets[j];
+      let inter=0;
+      const [small,big]=si.size<sj.size?[si,sj]:[sj,si];
+      small.forEach(x=>{ if(big.has(x)) inter++; });
+      const uni=si.size+sj.size-inter;
+      const d = uni? 1-inter/uni : 1;
+      D[i][j]=D[j][i]=d;
+    }
+  }
+  return D;
+}
+
+// UPGMA (average linkage). Devolve {tree, order}.
+function upgma(D0){
+  const n=D0.length;
+  if(n===1) return {tree:{leaf:0,h:0}, order:[0]};
+  // clusters ativos
+  const D=D0.map(r=>Float64Array.from(r));
+  const active=new Array(n).fill(true);
+  const size=new Array(n).fill(1);
+  const node=new Array(n); for(let i=0;i<n;i++) node[i]={leaf:i,h:0};
+  let count=n;
+  while(count>1){
+    // menor distância entre ativos
+    let bi=-1,bj=-1,bd=Infinity;
+    for(let i=0;i<D.length;i++){ if(!active[i])continue;
+      for(let j=i+1;j<D.length;j++){ if(!active[j])continue;
+        if(D[i][j]<bd){bd=D[i][j];bi=i;bj=j;}
+      }
+    }
+    // funde bj em bi
+    const ni=size[bi], nj=size[bj];
+    for(let k=0;k<D.length;k++){
+      if(!active[k]||k===bi||k===bj)continue;
+      const nd=(D[bi][k]*ni+D[bj][k]*nj)/(ni+nj);
+      D[bi][k]=D[k][bi]=nd;
+    }
+    node[bi]={children:[node[bi],node[bj]],h:bd};
+    size[bi]=ni+nj; active[bj]=false; count--;
+  }
+  const root=node[active.indexOf(true)];
+  // ordem das folhas (in-order)
+  const order=[];
+  (function walk(nd){ if('leaf'in nd){order.push(nd.leaf);return;} nd.children.forEach(walk); })(root);
+  return {tree:root, order};
+}
+
+// Atribui reinos a partir do continente dominante dos clusters em k grupos,
+// e subdivide o Holártico em Neártico/Paleártico.
+function atribuiReinos(tree, areas){
+  // Atribuição por continente de origem — robusta a qualquer corte de riqueza.
+  // Holártico = Neártico (América do Norte) + Paleártico (Europa, Ásia temperada,
+  // Eurásia, Magreb). Os demais reinos seguem o continente diretamente.
+  const PALETA={'Neártico':'#6fa8d0','Paleártico':'#2a5d8f','Neotropical':'#2f9e44',
+                'Afrotropical':'#7a4bbd','Oriental':'#d9a520','Australasiano':'#e0407a'};
+  // Ásia é ambígua: as áreas asiáticas TEMPERADAS são paleárticas; as TROPICAIS,
+  // orientais. Resolve pela árvore: uma área asiática cujo vizinho mais próximo é
+  // paleártico entra no Paleártico; senão, Oriental.
+  const AS_PALEARTICO=new Set(['Japan','China','Kazakhstan','Mongolia','Iran',
+     'Israel','Georgia','Azerbaijan','Turkey','Russian Federation','Kosovo',
+     'Syrian Arab Republic','Lebanon','Cyprus','Palestine, State of','Jordan',
+     'Iraq','Armenia','Uzbekistan','Kyrgyzstan','Tajikistan','Afghanistan',
+     'Saudi Arabia','Yemen','United Arab Emirates','Turkmenistan','Taiwan','Pakistan',
+     "Korea, Republic of [South]","Korea, Democratic People's Republic of [North]"]);
+  // A LESTE DA LINHA DE WALLACE: provincias indonesias (continente asiatico)
+  // cuja fauna e australasiana — Papuas e Molucas.
+  const WALLACE_LESTE=new Set(['Papua','Papua Barat','Papua Selatan',
+     'Papua Tengah','Papua Pegunungan','Papua Barat Daya',
+     'Maluku','Maluku Utara']);
+  // Norte da África: biogeograficamente paleártico, não afrotropical
+  // (o Saara é a barreira; ao norte dele a fauna é mediterrânea/paleártica).
+  const NORTE_AFRICA=new Set(['Morocco','Algeria','Tunisia','Libya','Egypt','Western Sahara']);
+  const leafReino={};
+  areas.forEach((a,i)=>{
+    const c=a.cont, nm=a.nome;
+    let r;
+    if(c==='na') r = (nm==='Mexico') ? 'Neotropical' : 'Neártico';
+    else if(c==='eu'||c==='ea') r='Paleártico';
+    else if(c==='af') r = NORTE_AFRICA.has(nm) ? 'Paleártico' : 'Afrotropical';
+    else if(c==='as'){
+      if(WALLACE_LESTE.has(nm)) r='Australasiano';
+      else r = AS_PALEARTICO.has(nm) ? 'Paleártico' : 'Oriental';
+    }
+    else if(c==='oc') r='Australasiano';
+    else r='Neotropical';   // sa, ca
+    leafReino[i]=r;
+  });
+  const cores={}; Object.keys(PALETA).forEach(k=>cores[k]=PALETA[k]);
+  return {leafReino, cores};
+}
+
+
+const CORES={af:'#296529',as:'#adc62f',eu:'#3040a6',ea:'#b946b9',na:'#818ccf',
+             ca:'#5aa12b',sa:'#5aa12b',oc:'#da6280',an:'#6b7280'};
+const NOMES={af:'África',as:'Ásia',eu:'Europa',ea:'Eurásia',na:'A. do Norte',
+             ca:'A. Central',sa:'A. do Sul',oc:'Oceania',an:'Antártida'};
+// Paleta dos REINOS — deliberadamente distinta da paleta de continentes,
+// para que trocar de modo nunca gere ambiguidade de cor.
+const RCOR={'Neártico':'#e08a1e','Paleártico':'#b5341f','Neotropical':'#1f7a5a',
+            'Afrotropical':'#6a3fb0','Oriental':'#3aa0d8','Australasiano':'#9c2f6f'};
+let DATA, EXP=true, COR='cont', CUR=null, MINSP=8;
+const tip=document.getElementById('tip');
+
+fetch('dendro_data.json').then(r=>r.json()).then(d=>{
+  DATA=d; renderMetodo();
+  document.getElementById('corte').addEventListener('input',e=>{
+    MINSP=+e.target.value; document.getElementById('cval').textContent=MINSP; recompute();
+  });
+  recompute();
+});
+
+function recompute(){
+  const areas=DATA.areas.filter(a=>a.t.length>=MINSP);
+  if(areas.length<3){ document.getElementById('sstat').textContent='poucas áreas'; return; }
+  const t0=performance.now();
+  const D=jaccardMatrix(areas);
+  const {tree,order}=upgma(D);
+  const {leafReino}=atribuiReinos(tree,areas);
+  // vizinhos por área (5 menores distâncias)
+  const viz={};
+  for(let i=0;i<areas.length;i++){
+    const arr=[];
+    for(let j=0;j<areas.length;j++) if(j!==i) arr.push([D[i][j],j]);
+    arr.sort((a,b)=>a[0]-b[0]);
+    viz[i]=arr.slice(0,5).map(([d,j])=>({nome:areas[j].nome,cont:areas[j].cont,sim:+(1-d).toFixed(3)}));
+  }
+  // similaridade média
+  let sum=0,cnt=0;
+  for(let i=0;i<areas.length;i++)for(let j=i+1;j<areas.length;j++){sum+=1-D[i][j];cnt++;}
+  const simMedia=cnt?sum/cnt:0;
+  CUR={areas,tree,order,leafReino,viz,simMedia,ms:performance.now()-t0};
+  document.getElementById('sstat').innerHTML=
+    `${areas.length} áreas passam do mínimo · similaridade média ${simMedia.toFixed(3)} · recalculado em ${CUR.ms.toFixed(0)} ms`;
+  const av=document.getElementById('saviso');
+  if(MINSP>=15){ av.className='aviso warn'; av.innerHTML='<b>Mínimo alto:</b> só as áreas mais ricas entram. A árvore fica limpa mas rasa — e os reinos podem colapsar num bloco só.'; }
+  else if(MINSP<=4){ av.className='aviso warn'; av.innerHTML='<b>Mínimo baixo:</b> entram muitas áreas pobres. Vizinhos raros aparecem (o Levante junto de Israel, os Balcãs completos), mas cresce o ruído — áreas de 3-4 táxons prendem-se a ramos por acaso.'; }
+  else { av.className='aviso ok'; av.innerHTML='Faixa equilibrada: estrutura suficiente sem ruído excessivo. O padrão da análise (≥8) fica nesta faixa.'; }
+  render();
+}
+
+function renderMetodo(){
+  const comp=DATA?DATA.compartilhados:0, tot=DATA?DATA.total_taxons:0;
+  const pend=tot?Math.round(100*(1-comp/tot)):0;
+  document.getElementById('metodo').innerHTML=`
+    <div class="mt">Como a árvore é construída</div>
+    <p>Duas áreas são tanto mais parecidas quanto mais espécies têm em comum. A medida disso é o
+    <b>índice de Jaccard</b>: os táxons que as duas compartilham, divididos pelo total de táxons das duas somadas.
+    O agrupamento em árvore usa <b>UPGMA</b> (ligação média). Tudo é recalculado <b>ao vivo no seu navegador</b>
+    sempre que você move o controle abaixo.</p>
+    <p><b>Os endêmicos ficam de fora, e não por descuido.</b> Uma espécie que só existe numa área nunca aparece na
+    interseção de par nenhum — não aproxima aquela área de nenhuma outra, apenas a afasta de todas. Como
+    <b>${pend}% dos táxons de opiliões são endêmicos de uma única área</b>, incluí-los só empurraria as áreas para
+    longe umas das outras e amontoaria tudo na base da árvore, sem revelar parentesco algum. Por isso a análise usa
+    apenas os <b>${comp} táxons que ocorrem em mais de uma área</b> — os únicos que têm algo a dizer sobre quem se
+    parece com quem.</p>
+    <p class="warn"><b>Por que não o índice de Simpson.</b> Simpson divide pelo menor dos dois conjuntos, e assim
+    premia áreas pobres: a Estônia tem 12 táxons, 11 também na Rússia — Simpson dá 0,92, uma falsa «quase-identidade»
+    que só reflete a pobreza da amostra estoniana. Jaccard devolve 0,12 e põe a Geórgia (0,24) como a verdadeira
+    vizinha da Rússia.</p>`;
+}
+
+function render(){
+  if(!CUR) return;
+  const {areas,tree,order,leafReino,viz,simMedia}=CUR;
+  document.getElementById('info').textContent=`${areas.length} áreas · Jaccard · UPGMA`;
+  // legenda
+  const RLABEL={'Oriental':'Oriental (Indo-Malaio)'};
+  const rlab=r=>RLABEL[r]||r;
+  const usados=[...new Set(areas.map((a,i)=>COR==='reino'?leafReino[i]:a.cont))];
+  if(COR==='reino'){
+    const ordem=['Neártico','Paleártico','Neotropical','Afrotropical','Oriental','Australasiano'];
+    const cnt={}; areas.forEach((a,i)=>{const r=leafReino[i];cnt[r]=(cnt[r]||0)+1;});
+    const near=cnt['Neártico']||0, pale=cnt['Paleártico']||0;
+    let html='';
+    if(near&&pale) html+=`<span style="font-weight:600;color:var(--ink)">Holártico:</span>`;
+    ordem.forEach(r=>{ if(cnt[r]) html+=`<span><i class="dot" style="background:${RCOR[r]}"></i>${rlab(r)} <b style="opacity:.55">${cnt[r]}</b></span>`; });
+    document.getElementById('leg').innerHTML=html;
+  } else {
+    document.getElementById('leg').innerHTML=Object.entries(NOMES)
+      .filter(([k])=>usados.includes(k))
+      .map(([k,v])=>`<span><i class="dot" style="background:${CORES[k]}"></i>${v}</span>`).join('');
+  }
+
+  const corArea=(a,i)=> COR==='reino' ? (RCOR[leafReino[i]]||'#888') : (CORES[a.cont]||'#888');
+  const pos={}; order.forEach((idx,i)=>pos[idx]=i);
+  const idxByCod={}; areas.forEach((a,i)=>idxByCod[a.cod]=i);
+  const N=order.length, RH=Math.max(11,Math.min(15,900/N)), TOP=30, LEFT=10, LW=210, W=780, H=N*RH+TOP+26;
+  const maxh=tree.h||1;
+  const P=2.6, f=EXP?(h=>Math.pow(h/maxh,P)):(h=>h/maxh);
+  const X=h=>LEFT+(1-f(h))*(W-LW-LEFT-24), Y=i=>TOP+i*RH+RH/2;
+  const svg=document.getElementById('svg');
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.setAttribute('width',W); svg.setAttribute('height',H);
+  let s='<g class="grid">';
+  const ticks=[0,.05,.1,.2,.35,.6,1].map(v=>v*maxh);
+  ticks.forEach(hv=>{const x=X(hv); s+=`<line x1="${x}" y1="${TOP-10}" x2="${x}" y2="${H-18}"/>`;});
+  s+='</g>';
+  ticks.forEach(hv=>{const x=X(hv); s+=`<text x="${x}" y="${TOP-15}" class="axis" text-anchor="middle">${(1-hv).toFixed(2)}</text>`;});
+  s+=`<text x="${LEFT}" y="${H-3}" class="axis">← menos similar</text>`;
+  s+=`<text x="${W-LW-24}" y="${H-3}" class="axis" text-anchor="end">mais similar →</text>`;
+
+  const grpDe=(a,i)=> COR==='reino'?leafReino[i]:a.cont;
+  const corGrp=g=> COR==='reino'?(RCOR[g]||'#888'):(CORES[g]||'#888');
+  const leafIdxOf=nd=>nd.leaf;
+  const cache=new Map();
+  function grupos(node,acc){
+    if('leaf'in node){ acc.add(grpDe(areas[node.leaf],node.leaf)); return acc; }
+    node.children.forEach(c=>grupos(c,acc)); return acc;
+  }
+  function corDe(node){
+    if(cache.has(node)) return cache.get(node);
+    const g=grupos(node,new Set());
+    const col=g.size===1?corGrp([...g][0]):'var(--ink-soft)';
+    cache.set(node,col); return col;
+  }
+  function walk(node){
+    if('leaf'in node){
+      const i=pos[node.leaf], a=areas[node.leaf], y=Y(i), x=X(0), col=corArea(a,node.leaf);
+      s+=`<circle cx="${x}" cy="${y}" r="3.2" fill="${col}"/>`;
+      s+=`<text x="${x+8}" y="${y+3.6}" class="lbl" data-i="${node.leaf}">${a.nome} <tspan fill="${col}" font-size="8.5" font-family="DM Mono">${a.ntot}</tspan></text>`;
+      return y;
+    }
+    const [c1,c2]=node.children;
+    const y1=walk(c1), y2=walk(c2);
+    const x=X(node.h), x1=X(c1.h||0), x2=X(c2.h||0);
+    // O trecho VERTICAL (a junção em si) usa a cor do pai: cinza se une reinos
+    // distintos, colorido se todo o clado é do mesmo reino.
+    const colV=corDe(node), opV=colV==='var(--ink-soft)'?.5:.9;
+    s+=`<path class="link" stroke="${colV}" stroke-opacity="${opV}" d="M${x},${y1} V${y2}"/>`;
+    // Cada trecho HORIZONTAL pertence ao seu FILHO, e recebe a cor do filho:
+    // assim o ramo que desce ao trio Australasiano fica vinho, não cinza.
+    const col1=corDe(c1), op1=col1==='var(--ink-soft)'?.5:.9;
+    const col2=corDe(c2), op2=col2==='var(--ink-soft)'?.5:.9;
+    s+=`<path class="link" stroke="${col1}" stroke-opacity="${op1}" d="M${x},${y1} H${x1}"/>`;
+    s+=`<path class="link" stroke="${col2}" stroke-opacity="${op2}" d="M${x},${y2} H${x2}"/>`;
+    return (y1+y2)/2;
+  }
+  walk(tree);
+  svg.innerHTML=s;
+
+  svg.querySelectorAll('.lbl').forEach(t=>{
+    const i=+t.dataset.i, a=areas[i];
+    t.addEventListener('mousemove',e=>{
+      const vz=(viz[i]||[]).map(v=>`<span style="color:${CORES[v.cont]}">●</span> ${v.nome} <b>${v.sim.toFixed(2)}</b>`).join('<br>');
+      const reino=leafReino[i];
+      tip.innerHTML=`<b>${a.nome}</b> · ${a.ntot} táxons`+
+        `<br><span style="opacity:.75">${NOMES[a.cont]||a.cont} · reino ${reino}${a.nend?` · ${a.nend} endêmicos`:''}</span>`+
+        `<div class="vz">vizinhos mais próximos:<br>${vz}</div>`;
+      tip.style.opacity=1;
+      tip.style.left=Math.min(e.clientX+14,innerWidth-270)+'px';
+      tip.style.top=Math.min(e.clientY+14,innerHeight-160)+'px';
+    });
+    t.addEventListener('mouseleave',()=>tip.style.opacity=0);
+  });
+  aplicaBusca(); renderRes();
+}
+
+function renderRes(){
+  const el=document.getElementById('res'); if(!CUR) return;
+  const {areas,leafReino}=CUR;
+  const cnt={}; areas.forEach((a,i)=>{const r=leafReino[i];cnt[r]=(cnt[r]||0)+1;});
+  const ordem=['Neártico','Paleártico','Neotropical','Afrotropical','Oriental','Australasiano'];
+  const RLABEL={'Oriental':'Oriental / Indo-Malaio'};
+  const chips=ordem.filter(r=>cnt[r]).map(r=>`<span class="rm"><i style="background:${RCOR[r]}"></i>${RLABEL[r]||r} <b style="opacity:.6">${cnt[r]}</b></span>`).join('');
+  el.innerHTML=`
+    <div class="rt">O que a árvore mostra</div>
+    <h3>Os reinos de Wallace aparecem sozinhos</h3>
+    <p>Nada nesta análise sabe o que é um continente, muito menos uma região biogeográfica. As áreas foram
+    agrupadas apenas pelos táxons que compartilham. Ainda assim, o que emerge são, reconhecivelmente, as regiões
+    zoogeográficas clássicas que Sclater e Wallace propuseram no século XIX olhando aves e mamíferos.</p>
+    <div class="realms">${chips}</div>
+    <p style="font-size:.82rem;margin-top:-4px"><b>Nota sobre os nomes.</b> O reino <b>Oriental</b> é o mesmo que hoje
+    muitos autores e a WWF chamam de <b>Indo-Malaio</b> (IM) — as duas designações são sinônimas. Aqui usamos «Oriental»,
+    o nome histórico de Wallace, mas ele cobre exatamente a mesma região: o subcontinente indiano, o Sudeste Asiático e
+    a Sonda, a oeste da Linha de Wallace.</p>
+    <p><b>O grande bloco setentrional é o Holártico</b>, e aparece como a biogeografia clássica o descreve: um
+    reino único que se divide em dois. As áreas norte-americanas formam o <b style="color:#e08a1e">Neártico</b>; as do
+    Velho Mundo temperado (Europa, Magreb, Rússia, Turquia, Japão, China), o <b style="color:#b5341f">Paleártico</b>.
+    São irmãos, por isso recebem tons vizinhos de azul. O que <i>não</i> emerge é a divisão Europa/Ásia: a
+    fronteira dos Urais não existe para os opiliões.</p>
+    <div class="destaque"><b>O Magreb pertence ao Paleártico, não à África.</b> Marrocos, Argélia e Tunísia
+    agrupam-se com Espanha e Itália; Marrocos tem a Espanha como terceira vizinha (0,21). A África subsaariana forma
+    um bloco Afrotropical à parte. O Saara, e não o Mediterrâneo, é a barreira.</div>
+    <div class="destaque"><b>O México é neotropical.</b> Vizinhos: Guatemala (0,49), Belize (0,24), Costa Rica (0,16);
+    o Texas só em quarto (0,11). A fronteira faunística das Américas não é o Rio Grande.</div>
+    <div class="destaque"><b>Onde está a Austrália?</b> Ela nem aparece — e isso é o argumento, não uma falha. Das 246
+    espécies australianas, 244 não ocorrem em nenhum outro lugar (99%): sobram só <b>2 espécies compartilhadas</b>, e
+    com tão pouco ela é filtrada em qualquer corte razoável. Sua interseção com a própria Papua é zero. Uma fauna quase
+    inteiramente endêmica é invisível para uma árvore de similaridade de espécies; só subir a análise para gêneros ou
+    famílias — níveis em que Austrália e Papua voltam a se tocar — recuperaria o bloco australasiano.</div>
+    <div class="destaque"><b>Kosovo e Israel, e o poder do corte.</b> No corte padrão os dois somem — têm 9 e 14
+    táxons. <b>Baixe o corte</b> e observe: o Kosovo cola nos Balcãs (Macedônia do Norte 0,24, Montenegro, Bósnia),
+    onde sempre pertenceu; Israel reúne-se ao Levante (Síria 0,50, Líbano 0,45, Chipre 0,36), que só aparece em
+    cortes baixos porque são áreas áridas e pobres, todas abaixo do filtro. Nenhum dos dois estava perdido — seus
+    parentes é que tinham sido filtrados.</div>
+    <p class="cav">A árvore mede o que a <b>escala taxonômica</b> (espécie) e a <b>malha geográfica</b> (a área
+    política) deixam medir. Mova o corte e veja os dois limites em ação: cortes altos limpam mas colapsam os reinos;
+    cortes baixos revelam vizinhos raros mas trazem ruído. Que as regiões clássicas emerjam apesar disso, de um grupo
+    que Wallace jamais examinou, sugere que os processos que as produziram marcaram também esta fauna.</p>`;
+}
+
+function aplicaBusca(){
+  const f=document.getElementById('busca').value.trim().toLowerCase();
+  document.querySelectorAll('.lbl').forEach(t=>{
+    const hit=f && t.textContent.toLowerCase().includes(f);
+    t.classList.toggle('hit',!!hit); t.classList.toggle('dim',!!f && !hit);
+  });
+}
+document.getElementById('busca').addEventListener('input',aplicaBusca);
+document.getElementById('escala').addEventListener('change',e=>{EXP=e.target.checked; render();});
+document.getElementById('cor').addEventListener('change',e=>{COR=e.target.value; render();});
+document.getElementById('btnTema').addEventListener('click',()=>{
+  const h=document.documentElement,n=h.getAttribute('data-tema')==='noite';
+  h.setAttribute('data-tema',n?'':'noite');
+  document.getElementById('btnTema').textContent=n?'Modo noite':'Modo dia';
+});
+</script>
+</body>
+</html>

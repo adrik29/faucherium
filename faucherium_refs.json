@@ -1,0 +1,3692 @@
+{
+ "meta": {
+  "title": "Opiliones relevant-checklists index by country",
+  "description": "Per-country list of relevant Opiliones checklists, for the Faucherium refs module.",
+  "primarySource": "Kury, Kury & Ramos-de-Oliveira (2024) Zootaxa 5515(1), Table 1",
+  "secondarySource": "Kury (2012) Zootaxa 3184",
+  "schemaVersion": "0.2",
+  "counts": {
+   "countries": 243,
+   "withChecklist": 159,
+   "gaps": 84,
+   "uniqueRefs": 102,
+   "refsWithFullCitation": 100
+  }
+ },
+ "worldwideBaseline": {
+  "refKey": "kury-kury-oliveira-2024",
+  "label": "Cobertura mundial",
+  "note": "Kury et al. 2024 cobre todos os países do mundo — baseline universal."
+ },
+ "references": {
+  "abrs-2003": {
+   "author": "ABRS",
+   "year": "2003",
+   "citation": "ABRS (Australian Biological Resources Study) (2003 onwards) Australian Faunal Directory. Australian Government Dept. of the Environment. Online."
+  },
+  "acosta-and-maury-1998": {
+   "author": "Acosta & Maury",
+   "year": "1998",
+   "citation": "Acosta, L.E. & Maury, E.A. (1998) Opiliones. In: Morrone, J.J. & Coscarón, S. (Eds.), Biodiversidad de Artrópodos argentinos. Ediciones Sur, La Plata, pp. 569–580."
+  },
+  "acosta-and-perez-gonzalez-2023": {
+   "author": "Acosta & Pérez-González",
+   "year": "2023",
+   "citation": null
+  },
+  "al-khazali-and-kachel-2024": {
+   "author": "Al-Khazali & Kachel",
+   "year": "2024",
+   "citation": "Al-Khazali, A.M. & Kachel, H.S. (2024) Contribution to the knowledge of harvestmen (Arachnida: Opiliones) from Iraq, with updated checklists for Iraq, Iran and Türkiye. Arachnologische Mitteilungen, 67, 4–12."
+  },
+  "armas-et-al-2017": {
+   "author": "Armas et al.",
+   "year": "2017",
+   "citation": "de Armas, L.F., Alegre Barroso, A., Barba-Díaz, R., Rodríguez-Cabrera, T.M., Alayón-García, G. & Pérez-González, A. (2017) Arácnidos. In: Diversidad biológica de Cuba: métodos de inventario, monitoreo y colecciones biológicas. Editorial AMA, La Habana, pp. 196–223."
+  },
+  "babalean-2005": {
+   "author": "Babalean",
+   "year": "2005",
+   "citation": "Babalean, A.F. (2005) General overview on the opilionid fauna (Arachnida, Opiliones) in Romania. Analele Ştiinţifice ale Universităţii \"Al. I. Cuza\" din Iaşi, Serie 2, Ştiinţe Naturale, 51, 47–54."
+  },
+  "bayram-et-al-2010": {
+   "author": "Bayram et al.",
+   "year": "2010",
+   "citation": "Bayram, A., Çorak Öcal İ, Danışman, T., Sancak, Z. & Yiğit, N. (2010) Checklist of the harvestmen of Turkey (Arachnida: Opiliones). Munis Entomology and Zoology, 5 (2), 563–585."
+  },
+  "bezdgcka-2008": {
+   "author": "Bezdģčka",
+   "year": "2008",
+   "citation": "Bezdģčka, P. (2008) Seznam sekáčů (Opiliones) České republiky [Checklist of harvestmen (Opiliones) of the Czech Republic]. Klapalekiana, 44, 109–120."
+  },
+  "bezdgcka-et-al-2017": {
+   "author": "Bezdģčka et al.",
+   "year": "2017",
+   "citation": "Bezdģčka, P., Bezdģčková, K. & Kvamme, T. (2017) Revised checklist of Nordic harvestmen (Opiliones) with five species new to Norway. Arachnologische Mitteilungen, 54, 59–62."
+  },
+  "blick-and-komposch-2004": {
+   "author": "Blick & Komposch",
+   "year": "2004",
+   "citation": "Blick, T. & Komposch, C. (2004 onwards) Checkliste der Weberknechte Mittel- und Nordeuropas. Checklist of the harvestmen of Central and Northern Europe. (Arachnida: Opiliones). Version 27. Dezember 2004. Available from: http://www.AraGes. de/checklist.html#2004_Opiliones (accessed 10 September 2024)"
+  },
+  "bliss-and-martens-1995": {
+   "author": "Bliss & Martens",
+   "year": "1995",
+   "citation": "Bliss, P. & Martens, J. (1995) Weberknechte. In: Platen, R., Blick, T. Bliss, P. Drogla, R. Malten, A., Martens, J., Sacher, P. & Wunderlich, J., Verzeichnis der Spinnentiere (excl. Acarida) Deutschlands (Arachnida: Araneida, Opilionida, Pseudoscorpionida. Arachnologische Mitteilungen, Sonderband 1, pp. 52–53."
+  },
+  "capocasale-2003": {
+   "author": "Capocasale",
+   "year": "2003",
+   "citation": "Capocasale, R.M. (2003) Diversidad de la biota Uruguaya Opiliones. Anales del Museo Nacional de Historia Natural y Antropologia Montevideo, 10 (2), 1–8."
+  },
+  "caporiacco-1948": {
+   "author": "Caporiacco",
+   "year": "1948",
+   "citation": "Caporiacco, L. di (1948) Arachnida of British Guiana collected in 1931 and 1936 by professors Beccari and Romiti. Proceedings of the Zoological Society of London, 118 (3), 607–747."
+  },
+  "cawley-2002": {
+   "author": "Cawley",
+   "year": "2002",
+   "citation": "Cawley, M. (2002) A review of the Irish harvestmen (Arachnida: Opiliones). Bulletin of the Irish Biogeographical Society, 26, 106–137."
+  },
+  "cawley-2021": {
+   "author": "Cawley",
+   "year": "2021",
+   "citation": "Cawley, M. (2021) An indexed bibliographical checklist of the harvestmen (Arachnida: Opiliones) of Ireland, 1836–2020. Bulletin of the Irish Biogeographical Society, 45, 62–76."
+  },
+  "cekalovic-1986": {
+   "author": "Cekalovic",
+   "year": "1986",
+   "citation": "Cekalovic-K., T.N. (1986) Catálogo de los Opiliones de Chile (Arachnida). Boletin de la Sociedad de Biologia de Concepción, 56, 7–29. [1985]"
+  },
+  "chemini-1995": {
+   "author": "Chemini",
+   "year": "1995",
+   "citation": "Chemini, C. (1995) 21, Arachnida. Scorpiones, Palpigradi, Solifugae, Opiliones. In: Minelli, A., Ruffo, S. & La Posta, S. (Eds.), Checklist delle specie della fauna italiana. Calderini, Bologna, pp. 1–42."
+  },
+  "cokendolpher-1990": {
+   "author": "Cokendolpher",
+   "year": "1990",
+   "citation": "Cokendolpher, J.C. (1990) Harvestmen of Egypt (Arachnida: Opiliones). Serket, 2, 9–13."
+  },
+  "cokendolpher-and-camilo-rivera-1989": {
+   "author": "Cokendolpher & Camilo-Rivera",
+   "year": "1989",
+   "citation": "Cokendolpher, J.C. & Camilo-Rivera, G.R. (1989) Annotated bibliography to the harvestmen of the West Indies (Arachnida: Opiliones). Occasional Papers of the Florida State Collection of Arthropods, 5, 1–20."
+  },
+  "cokendolpher-and-lee-1993": {
+   "author": "Cokendolpher & Lee",
+   "year": "1993",
+   "citation": "Cokendolpher, J.C. & Lee, V.F. (1993) Catalogue of the Cyphopalpatores and bibliography of the harvestmen (Arachnida, Opiliones) of Greenland, Canada, U.S.A., and Mexico. Privately Published, Vintage Press, Lubbock, Texas, 82 pp."
+  },
+  "davidson-2019": {
+   "author": "Davidson",
+   "year": "2019",
+   "citation": "Davidson, M.B. (2019) The British harvestman (Opiliones) fauna: 50 years of biodiversity change, and an annotated checklist. Arachnology, 18 (3), 213–222."
+  },
+  "delfosse-2004": {
+   "author": "Delfosse",
+   "year": "2004",
+   "citation": "Delfosse, E. (2004) Catalogue préliminaire des Opilions de France métropolitaine (Arachnida: Opiliones). Bulletin de Phyllie, 20, 34–58."
+  },
+  "delfosse-2017": {
+   "author": "Delfosse",
+   "year": "2017",
+   "citation": "Delfosse, E. (2017) Catalogue des Opilions de France (Arachnida : Opiliones) - Métropole et Outremer. Revue arachnologique, Série 2, 4, 35–40."
+  },
+  "enghoff-et-al-2014": {
+   "author": "Enghoff et al.",
+   "year": "2014",
+   "citation": "Enghoff, H., Pedersen, J. & Toft, S. (2014) Danske mejere - en fauna i vækst [Danish harvestmen - a fauna on the increase]. Entomologiske Meddelelser, 82, 1–12."
+  },
+  "escobar-anleu-2020": {
+   "author": "Escobar-Anleu",
+   "year": "2020",
+   "citation": "Escobar-Anleu, B.I. (2020) Estado actual del conocimiento del orden Opiliones en Guatemala y primer registro de Paecilaema toledense Goodnight & Goodnight, 1977 para el país. Revista Ibérica de Aracnología, 36, 109–114."
+  },
+  "forster-1948b": {
+   "author": "Forster",
+   "year": "1948b",
+   "citation": "Forster, R.R. (1948b) The sub-order Cyphophthalmi Simon in New Zealand. Dominion Museum records in entomology, 1 (7), 79–119."
+  },
+  "forster-1949a": {
+   "author": "Forster",
+   "year": "1949a",
+   "citation": "Forster, R.R. (1949) Australian Opiliones. Memoirs of the National Museum of Victoria, 16, 59–89."
+  },
+  "forster-1954": {
+   "author": "Forster",
+   "year": "1954",
+   "citation": "Forster, R.R. (1954) The New Zealand harvestmen (sub-order Laniatores). Canterbury Museum Bulletin, 2, 1–329."
+  },
+  "gerlach-2010": {
+   "author": "Gerlach",
+   "year": "2010",
+   "citation": "Gerlach, J. (2010) Order Opiliones Sundevall, 1833: harvestmen. In: Gerlach, J. & Marusik, Y.M. (Eds.), Arachnida and Myriapoda of the Seychelles islands. Siri Scientific Press, Manchester, pp. 312–320."
+  },
+  "hillyard-2005": {
+   "author": "Hillyard",
+   "year": "2005",
+   "citation": "Hillyard, P.D. (2005) Harvestmen: keys and notes for the identifications of British species. Third edition. Synopses of the British Fauna. New Series. No 4. Field Studies Council, Shrewsbury, 167 pp."
+  },
+  "kamarulzaman-et-al-2017": {
+   "author": "Kamarulzaman et al.",
+   "year": "2017",
+   "citation": "Kamarulzaman, F.-E., Nasir, D.M., Mamat, N.-S., Rahim, F. & Hazmi, I.R. (2017) A preliminary checklist of harvestmen (Arachnida: Opiliones) in Malaysia. Serangga, 22 (1), 65–84."
+  },
+  "karaman-1995": {
+   "author": "Karaman",
+   "year": "1995",
+   "citation": "Karaman, I.M. (1995) Diverziteit faune kosaca (Opiliones, Arachnida) Jugoslavije sa pregledom vrsta od mešunarodnog značaja [Diversity of harvestmen (Opiliones, Arachnida) of Yugoslavia with an overview of species of international importance]. In: Stevanović, V. & Vasić, V. (Eds.), Biodiverziteit Jugoslavije sa pregledom vrsta od mešunarodnog značaja. Bioloski fakultet i Ecolibri, Beograd, pp. 329–335."
+  },
+  "kauri-1963": {
+   "author": "Kauri",
+   "year": "1963",
+   "citation": "Kauri, H. (1963) Harvestmen (Opiliones) from the Azores. Boletim do Museu Municipal do Funchal, 17 (58), 10–18."
+  },
+  "kauri-1980": {
+   "author": "Kauri",
+   "year": "1980",
+   "citation": "Kauri, H. (1980) Terrestrial invertebrates of the Faroe Islands: II. Harvest-spiders. Fauna norvegica, 27 (1–2), 72–75."
+  },
+  "kim-et-al-2006": {
+   "author": "Kim et al.",
+   "year": "2006",
+   "citation": "Kim, D.H., Lee, J.-W. & Kim, J.-P. (2006) The checklist of Korean Opiliones (Arachnida). Korean Arachnology, 22, 31–38."
+  },
+  "klimes-2000": {
+   "author": "Klimeš",
+   "year": "2000",
+   "citation": "Klimeš, L. (2000) Checklist of harvestmen (Opiliones) of Czechia and Slovakia. Ekológia, 19 (3), 125–128."
+  },
+  "komposch-2004": {
+   "author": "Komposch",
+   "year": "2004",
+   "citation": "Komposch, C. (2004) The harvestman fauna of Hungary (Arachnida, Opiliones). European Arachnology, 2002, 227–242."
+  },
+  "komposch-2011": {
+   "author": "Komposch",
+   "year": "2011",
+   "citation": "Komposch, C. (2011) Opiliones (Arachnida). In: Schuster, R. (Ed.), Checklisten der Fauna Österreichs. No. 5. Österreichischen Akademie der Wissenschaften, Vienna, pp. 10–27."
+  },
+  "komposch-and-gruber-2004": {
+   "author": "Komposch & Gruber",
+   "year": "2004",
+   "citation": "Komposch, C. (2004) The harvestman fauna of Hungary (Arachnida, Opiliones). European Arachnology, 2002, 227–242."
+  },
+  "kritscher-1956": {
+   "author": "Kritscher",
+   "year": "1956",
+   "citation": "Kritscher, E. (1956) Teil IX c: Opiliones, Weberknechte. In: Strouhal, H. (Ed.), Catalogus Faunae Austriae. Springer Verlag, Wien, pp. 1–8."
+  },
+  "kurt-2014c": {
+   "author": "Kurt",
+   "year": "2014c",
+   "citation": "Kurt, K. (2014) Updated checklist of harvestmen (Arachnida: Opiliones) in Turkey. Archives of biological sciences, 66 (4), 1617–1631."
+  },
+  "kurt-et-al-2010": {
+   "author": "Kurt et al.",
+   "year": "2010",
+   "citation": "Kurt, K., Köksal Erman, Ö., Demir, H. & Seyyar, O. (2010) The Turkish Harvestmen (Opiliones) with zoogeographical remarks. Serket, 12 (2), 33–44."
+  },
+  "kury-2003": {
+   "author": "Kury",
+   "year": "2003",
+   "citation": "Kury, A.B. (2003) Annotated catalogue of the Laniatores of the New World (Arachnida, Opiliones). Revista Ibérica de Aracnología, vol. especial monográfico, 1, 1–337."
+  },
+  "kury-and-cokendolpher-2000": {
+   "author": "Kury & Cokendolpher",
+   "year": "2000",
+   "citation": "Kury, A.B. & Cokendolpher, J.C. (2000) Opiliones. In: González Soriano, E., Llorente Bousquets, J. & Papavero, N. (Eds.), Biodiversidad, Taxonomía y Biogeografía de Artrópodos de México: Hacia una síntesis de su conocimiento. Vol. II. UNAM, Facultad de Ciencias, México, D.F, pp. 137–157."
+  },
+  "kury-kury-oliveira-2024": {
+   "author": "Kury, Kury & Oliveira",
+   "year": "2024",
+   "citation": "Kury, A.B., Kury, I.S. & Oliveira, A.B.R. de (2024) Checklists of extant harvestmen (Arachnida: Opiliones) species for all the countries of the world. Zootaxa, 5515(1), 1–162."
+  },
+  "lavery-2017": {
+   "author": "Lavery",
+   "year": "2017",
+   "citation": "Lavery, A.H. (2017) Annotated Checklist of the Spiders, Harvestmen, and Pseudoscorpions of the Falkland Islands and South Georgia. Arachnology, 17 (5), 210–228. [http://www.bioone.org/doi/full/10.13156/]"
+  },
+  "lawrence-1931": {
+   "author": "Lawrence",
+   "year": "1931",
+   "citation": "Lawrence, R.F. (1931) The harvest-spiders (Opiliones) of South Africa. Annals of the South African Museum, 29 (2), 341–508."
+  },
+  "lawrence-1959": {
+   "author": "Lawrence",
+   "year": "1959",
+   "citation": "Lawrence, R.F. (1959) IX. Arachnides-Opilions. In: Faune de Madagascar. Vol. 9. L’Institut de Recherche Scientifique, Gouvernment de la République Malgache, Tananarive – Tsimbazaza, pp. 1–121."
+  },
+  "lengyel-2010": {
+   "author": "Lengyel",
+   "year": "2010",
+   "citation": "Lengyel, G.D. (2010) Contribution to the knowledge of the harvestmen of Hungary (Arachnida: Opiliones). Folia Entomologica Hungarica, 71, 5−13."
+  },
+  "lengyel-and-muranyi-2006": {
+   "author": "Lengyel & Murányi",
+   "year": "2006",
+   "citation": "Lengyel, G.D. & Murányi, D. (2006) Data to the Hungarian harvestman (Opiliones) fauna. Folia Historico Naturalia Musei Matraensis, 30, 117–128."
+  },
+  "lepiney-1940": {
+   "author": "Lépiney",
+   "year": "1940",
+   "citation": "Lépiney, J. de (1940) Solifuges et Opilionides du Maroc déterminés par le Dr. C. F. Roewer. Bulletin de la Société des Sciences Naturelles du Maroc, 19 (2), 116–118. [1939]"
+  },
+  "li-and-song-1993": {
+   "author": "Li & Song",
+   "year": "1993",
+   "citation": "Li, S. & Song, D. (1993) A revision of Chinese Harvestmen, with a note on their geographical distribution. Scientific Treatise on Systematic and Evolutionary Zoology, 2, 237–245."
+  },
+  "lotz-2009": {
+   "author": "Lotz",
+   "year": "2009",
+   "citation": "Lotz, L.N. (2009) Harvestmen (Arachnida: Opiliones) in southern Africa - an annotated catalogue with notes on distribution. Navorsinge van die Nasionale Museum, 25 (1), 1–45."
+  },
+  "mello-leitao-1932": {
+   "author": "Mello-Leitão",
+   "year": "1932",
+   "citation": "Mello-Leitão, C.F. (1932) Opiliões do Brasil. Revista do Museu Paulista, 17 (2), 1–505, 61 pls."
+  },
+  "mello-leitao-1939": {
+   "author": "Mello-Leitão",
+   "year": "1939",
+   "citation": "Mello-Leitão, C.F. (1939) Les arachnides et la zoogeographie de l’Argentine. Physis, Revista de la Sociedad Argentina de Ciencias Naturales, 17, 601–630."
+  },
+  "mitov-2000": {
+   "author": "Mitov",
+   "year": "2000",
+   "citation": "Mitov, P.G. (2000) Contribution to the knowledge of the harvestmen (Arachnida: Opiliones) of Albania. Ekológia, 19, 159– 170."
+  },
+  "modebadze-et-al-2023": {
+   "author": "Modebadze et al.",
+   "year": "2023",
+   "citation": "Modebadze, N., Martens, J., Snegovaya, N.Y. & Barjadze, S. (2023) An annotated list of the Georgian harvestmen (Arachnida, Opiliones). Caucasiana, 2, 211–230. [in English]"
+  },
+  "muster-2007": {
+   "author": "Muster",
+   "year": "2007",
+   "citation": "Muster, C. (2007) Weberknechte - opilions - Arachnida, Opiliones. Ferrantia, 50, 209–216."
+  },
+  "muster-and-meyer-2014": {
+   "author": "Muster & Meyer",
+   "year": "2014",
+   "citation": "Muster, C. & Meyer, M. (2014) Verbreitungsatlas der Weberknechte des Großherzogtums Luxemburg. Ferrantia, 70, 1–112."
+  },
+  "muster-et-al-2016": {
+   "author": "Muster et al.",
+   "year": "2016",
+   "citation": "Muster, C., Blick, T. & Schönhofer, A.L. (2016) Rote Liste und Gesamtartenliste der Weberknechte (Arachnida: Opiliones) Deutschlands. 3. Fassung, Stand April 2008, einzelne Änderungen und Nachträge bis August 2015. Naturschutz und Biologische Vielfalt, 70 (4), 513–536."
+  },
+  "nosek-1904": {
+   "author": "Nosek",
+   "year": "1904",
+   "citation": "Nosek, A. (1904) Pavoukovití členovci Černé Hory [Arachnoidea montenigrina]. Sitzungsberichte der Königlichen Böhmischen Gesellschaft der Wissenschaften, 1903 (46), 1–4."
+  },
+  "novak-2004": {
+   "author": "Novak",
+   "year": "2004",
+   "citation": "Novak, T. (2004) An overview of harvestmen (Arachnida: Opiliones) in Croatia. Natura Croatica, 13 (3), 231–296."
+  },
+  "novak-2005": {
+   "author": "Novak",
+   "year": "2005",
+   "citation": "Novak, T. (2005) An overview of harvestmen (Arachnida: Opiliones) in Bosnia and Herzegovina. Natura Croatica, 14 (4), 301–350."
+  },
+  "novak-et-al-2006": {
+   "author": "Novak et al.",
+   "year": "2006",
+   "citation": "Novak, T., Delakorda, S.L. & Novak, L.S. (2006) A review of harvestmen (Arachnida: Opiliones) in Slovenia. Zootaxa, 1325 (1), 267–276. Olson, D.M., Dinerstein, E., Wikramanayake, E.D., Burgess, N.D., Powell, G.V.N., Underwood, E.C., D’Amico, J.A., Itoua, I., Strand, H.E., Morrison, J.C., Loucks, C.J., Allnutt, T.F., Ricketts, T.H., Kura, Y., Lamoreux, J.F., Wettengel, W.W., Hedao, P. & Kassem, K.R. (2001) Terrestrial ecoregions of the world: A new map of life on Earth. BioScience, 51, 933–938."
+  },
+  "pack-beresford-1926": {
+   "author": "Pack-Beresford",
+   "year": "1926",
+   "citation": "Pack-Beresford, D.R. (1926) A list of the harvest-spiders of Ireland. Proceedings of the Royal Irish Academy, 37 (15), 125– 140."
+  },
+  "pantini-and-isaia-2019": {
+   "author": "Pantini & Isaia",
+   "year": "2019",
+   "citation": "Pantini, P. & Isaia, M. (2019) Araneae.it: the online Catalog of Italian spiders with addenda on other Arachnid Orders occurring in Italy (Arachnida: Araneae, Opiliones, Palpigradi, Pseudoscorpionida, Scorpiones, Solifugae). Fragmenta Entomologica, 51 (2), 127–152. Available from: https://www.araneae.it/ (accessed 7 June 2023)"
+  },
+  "pavesi-1878": {
+   "author": "Pavesi",
+   "year": "1878",
+   "citation": "Pavesi, P. (1878) Nuovi risultati aracnologici delle Crociere del “Violante”. Aggiunto un catalogo sistematico degli Aracnidi di Grecia. Annali del Museo Civico di Storia Naturale di Genova, (series 1) 11, 337–396."
+  },
+  "pavesi-1880": {
+   "author": "Pavesi",
+   "year": "1880",
+   "citation": "Pavesi, P. (1880) Studi sugli Aracnidi Africani. I. Aracnidi di Tunisia. Annali del Museo Civico di Storia Naturale di Genova, 15, 283–388."
+  },
+  "perez-schultheiss-2021": {
+   "author": "Pérez-Schultheiss",
+   "year": "2021",
+   "citation": "Pérez-Schultheiss, J. (2021) Capítulo III. Opiliones de Chile: Estado del conocimiento y checklist de las especies. Parasitología Latinoamericana, 70 (2), 51–81."
+  },
+  "pfliegler-et-al-2017": {
+   "author": "Pfliegler et al.",
+   "year": "2017",
+   "citation": "Pfliegler, W., Schönhofer, A.L., Niedbała, W., Vella, P., Sciberras, A. & Vella, A. (2017) New records of mites (Acari) and harvestmen (Opiliones) from Malta with a preliminary checklist of Maltese Arachnida. Soil Organisms, 89 (2), 85–110."
+  },
+  "prieto-2003": {
+   "author": "Prieto",
+   "year": "2003",
+   "citation": "Prieto, C.E. (2003) Primera actualización de la Check-list de los Opiliones de la Peninsula Ibérica e Islas Baleares. Revista Ibérica de Aracnología, 8, 125–141."
+  },
+  "prieto-2008": {
+   "author": "Prieto",
+   "year": "2008",
+   "citation": "Prieto, C.E. (2008) Updating the checklist of the Iberian opiliofauna: corrections, suppressions and additions. Revista Ibérica de Aracnología, 16, 49–65. [2007]"
+  },
+  "rafalski-and-starega-1997": {
+   "author": "Rafalski & Staręga",
+   "year": "1997",
+   "citation": "Rafalski, J. & Staręga, W. (1997) Opiliones - Kosarze. In: Razowski, J. (Ed.), Wykaz zwierząt Polski [Checklist of Animals of Poland]. Vol. 4. ISIEZ PAN, Krakow, pp. 260–261."
+  },
+  "redikortsev-1936": {
+   "author": "Redikortsev",
+   "year": "1936",
+   "citation": "Redikortsev, V.V. (1936) Материалы к фауне Опилионес СССР [Materialy k faune Opiliones SSSR; = Beiträge zur Opilioniden- Fauna von U.S.S.R.]. Trudy Zoologiceskogo Instituta [Proceedings of the Zoological Institute] Akademija Nauk SSSR, 3, 33–57."
+  },
+  "schenkel-1939": {
+   "author": "Schenkel",
+   "year": "1939",
+   "citation": "Schenkel, E. (1939) Arthropodes da Madeira. IV. Araneae, Opiliones, Pseudoscorpiones. Broteria, 8 (2), 82–89."
+  },
+  "shavanova-2004": {
+   "author": "Shavanova",
+   "year": "2004",
+   "citation": "Shavanova, T.M. (2004) Species composition of the harvestmen (Arachnida: Opiliones) in biocoenoses of the vicinities of Minsk (Belarus). Arthropoda Selecta Special Issue, 1, 293–295."
+  },
+  "shultz-2019": {
+   "author": "Shultz",
+   "year": "2019",
+   "citation": "Shultz, J.W. (2019) Opiliones of Canada. ZooKeys, 819 (17), 57–65."
+  },
+  "snegovaya-2004": {
+   "author": "Snegovaya",
+   "year": "2004",
+   "citation": "Snegovaya, N.Y. (2004) Preliminary notes on the harvestman fauna (Opiliones) of Azerbaijan. Arthropoda Selecta Special Issue, 1, 307–318."
+  },
+  "snegovaya-2008": {
+   "author": "Snegovaya",
+   "year": "2008",
+   "citation": "Snegovaya, N.Y. (2008) New data on the harvestman fauna of Israel (Arachnida: Opiliones). Bulletin of the British Arachnological Society, 14, 272–280."
+  },
+  "snegovaya-et-al-2018": {
+   "author": "Snegovaya et al.",
+   "year": "2018",
+   "citation": "Snegovaya, N.Y., Cokendolpher, J.C. & Mozaffarian, F. (2018) The Opiliones of Iran with a description of a new genus and two new species. Journal of Arachnology, 46, 69–80."
+  },
+  "soares-and-soares-1985": {
+   "author": "Soares & Soares",
+   "year": "1985",
+   "citation": "Soares, H.E.M. & Soares, B.A.M. (1985a) Contribution à l'étude des opilions (Opiliones: Cosmetidae, Phalangodidae, Gonyleptidae) du Paraguay. Revue suisse de Zoologi,e 92, 3–18."
+  },
+  "spungis-2008": {
+   "author": "Spuņģis",
+   "year": "2008",
+   "citation": "Spuņģis, V. (2008) Fauna, distribution, habitat preference and abundance of harvestmen (Opiliones) in Latvia. Latvijas Entomologs, 45, 14–24."
+  },
+  "starega-1976b": {
+   "author": "Staręga",
+   "year": "1976b",
+   "citation": "Staręga, W. (1976b) Die Weberknechte (Opiliones, excl. Sironidae) Bulgariens. Annales Zoologici [Polska Akademia Nauk], 33 (18), 287–433."
+  },
+  "starega-1978": {
+   "author": "Staręga",
+   "year": "1978",
+   "citation": "Staręga, W. (1978) Katalog der Weberknechte (Opiliones) der Sowjet-Union. Fragmenta Faunistica, 23 (10), 197–241."
+  },
+  "starega-1984": {
+   "author": "Staręga",
+   "year": "1984",
+   "citation": "Staręga, W. (1984) Revision der Phalangiidae (Opiliones), III. Die afrikanischen Gattungen der Phalangiinae, nebst Katalog aller afrikanischen Arten der Familie. Annales Zoologici, 38 (1), 1–79."
+  },
+  "starega-1992": {
+   "author": "Staręga",
+   "year": "1992",
+   "citation": "Staręga, W. (1992) An annotated check-list of harvestmen, excluding Phalangiidae, of the Afrotropical Region (Opiliones). Annals of the Natal Museum, 33 (2), 271–336."
+  },
+  "suzuki-1985a": {
+   "author": "Suzuki",
+   "year": "1985a",
+   "citation": "Suzuki, S. (1985a) A synopsis of the Opiliones of Thailand (Arachnida) I. Cyphophthalmi and Laniatores. Steenstrupia, 11 (3), 69–110."
+  },
+  "tedeschi-and-sciaky-1996": {
+   "author": "Tedeschi & Sciaky",
+   "year": "1996",
+   "citation": "Tedeschi, M. & Sciaky, R. (1996) Opilioni (Arachnida: Opiliones) della Svizzera cisalpina (Ticino, Moesano) raccolti dal Dr. Alessandro Focarile. Bollettino della Società Ticinese di Scienze Naturali, 84, 41–49."
+  },
+  "thorell-1889": {
+   "author": "Thorell",
+   "year": "1889",
+   "citation": "Thorell, T.T.T. (1889) Aracnidi Artrogastri Birmani raccolti da L. Fea nel 1885–1887. In: Viaggio di Leonardo Fea in Birmania e regione vicine. XXI. Annali del Museo Civico di Storia Naturale di Genova, 7, pp. 521–729, pl. 5."
+  },
+  "toft-2004": {
+   "author": "Toft",
+   "year": "2004",
+   "citation": "Toft, S. (2004) Mejerne. Natur og Museum, 43 (3), 1–36."
+  },
+  "tomasson-et-al-2014": {
+   "author": "Tomasson et al.",
+   "year": "2014",
+   "citation": "Tomasson, K., Tammru, T. & Kurina, O. (2014) Harvestmen (Arachnida: Opiliones) in Estonia: results of the Estonian Malaise Trap Project. Entomologica Fennica, 25, 142–156."
+  },
+  "tsurusaki-1993": {
+   "author": "Tsurusaki",
+   "year": "1993",
+   "citation": "Tsurusaki, N. (1993) Opiliones. In: J. Nature Conservation Bureau (Wildlife Division) of the Environment Agency (Ed.), Checklist of Species of Wild Animals and Plants in Japan (Invertebrates III). Japan Wildlife Research Center, Tokyo, pp. 81–83."
+  },
+  "tumss-1963": {
+   "author": "Tumšs",
+   "year": "1963",
+   "citation": "Tumšs, V. (1963) Par Latvijas PSR neîsto zirnekďu (Opiliones) faunu [Über die Weberknechtefauna (Opiliones) der Lettischen SSR]. Latvijas Entomologs, 7, 53–58."
+  },
+  "uddstrom-and-rinne-2016": {
+   "author": "Uddström & Rinne",
+   "year": "2016",
+   "citation": "Uddström, A. & Rinne, V. (2016) Two opilionid species new to Finland: Opilio dinaricus and Mitostoma chrysomelas (Arachnida, Opiliones). Memoranda Societatis pro Fauna et Flora Fennica, 92, 32–34."
+  },
+  "uddstrom-et-al-2013": {
+   "author": "Uddström et al.",
+   "year": "2013",
+   "citation": "Uddström, A., Rinne, V. & Pajunen, T. (2013) Opiliones new to Finland and an updated checklist. Memoranda Societatis pro Fauna et Flora Fennica, 89, 1–3."
+  },
+  "vanhercke-2010": {
+   "author": "Vanhercke",
+   "year": "2010",
+   "citation": "Vanhercke, L. (2010) Hooiwagens in Belgie - een overzicht [Harvestmen in Belgium - a survey]. Nieuwsbrief van de Belgische Arachnologische Vereniging, 25 (2), 138–157."
+  },
+  "vanhercke-2018": {
+   "author": "Vanhercke",
+   "year": "2018",
+   "citation": "Vanhercke (2018) Soortenlijst van de Belgische Hooiwagens. Available from: https://belgianspiders.be/soortenlijst-van-de- belgische-spinnen/soortenlijst-van-de-belgische-hooiwagens/ (accessed 10 September 2024)"
+  },
+  "villarreal-et-al-2023": {
+   "author": "Villarreal et al.",
+   "year": "2023",
+   "citation": "Villarreal, O., Ahumada-C., D. & Delgado-Santa, L. (2023) Mapping the distribution of armored harvestmen (Opiliones, Laniatores) in Colombia: updated list of species, taxonomic contributions and insight of diversity in protected areas. ZooKeys, 1175, 223–284."
+  },
+  "wang-1953": {
+   "author": "Wang",
+   "year": "1953",
+   "citation": "Wang, F.-C. (1953) A list of Chinese spiders of the order Opiliones. Kunchong-xuebao: jikan [Acta entomologica Sinica], 3, 503–512."
+  },
+  "wijnhoven-2005": {
+   "author": "Wijnhoven",
+   "year": "2005",
+   "citation": "Wijnhoven, H. (2005) Checkliste der niederländischen Weberknechte (Arachnida: Opilionida). Spined, nieuwsbrief Spinnenwerkgroep Nederland, 20, 4–12."
+  },
+  "wijnhoven-2009": {
+   "author": "Wijnhoven",
+   "year": "2009",
+   "citation": "Wijnhoven, H. (2009) De Nederlandse hooiwagens (Opiliones). Nederlandse Faunistische Mededelingen, 1, 5–118."
+  },
+  "winiarska-2008": {
+   "author": "Winiarska",
+   "year": "2008",
+   "citation": "Winiarska, G. (2008) Kosarze, Labuńce (Opiliones). In: Bogdanowicz, W., Chudzicka, E., Pilipiuk, I. & Skibińska, E. (Eds.), Fauna Polski – Charakterystyka i wykaz gatunków [= Fauna of Poland – characteristics and checklist of species]. Vol. III. Muzeum i Instytut Zoologii PAN, Warszawa, pp. 3–5. WorldAtlas (n.d.) The Four Sub-Regions of Oceania. Available from: https://www.worldatlas.com/articles/the-four-sub-regions- of-oceania.html (accessed 6 September 2024)"
+  }
+ },
+ "countries": {
+  "DZA": {
+   "name": "Algeria",
+   "continent": "Africa",
+   "iso": "DZA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    }
+   ]
+  },
+  "AGO": {
+   "name": "Angola",
+   "continent": "Africa",
+   "iso": "AGO",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "BEN": {
+   "name": "Benin",
+   "continent": "Africa",
+   "iso": "BEN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "BWA": {
+   "name": "Botswana",
+   "continent": "Africa",
+   "iso": "BWA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "BFA": {
+   "name": "Burkina Faso",
+   "continent": "Africa",
+   "iso": "BFA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "BDI": {
+   "name": "Burundi",
+   "continent": "Africa",
+   "iso": "BDI",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "CPV": {
+   "name": "Cabo Verde",
+   "continent": "Africa",
+   "iso": "CPV",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "CMR": {
+   "name": "Cameroon",
+   "continent": "Africa",
+   "iso": "CMR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "CAF": {
+   "name": "Central African Republic",
+   "continent": "Africa",
+   "iso": "CAF",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "TCD": {
+   "name": "Chad",
+   "continent": "Africa",
+   "iso": "TCD",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "COM": {
+   "name": "Comoros",
+   "continent": "Africa",
+   "iso": "COM",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "COG": {
+   "name": "Congo",
+   "continent": "Africa",
+   "iso": "COG",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "CIV": {
+   "name": "Côte d'Ivoire /Ivory Coast",
+   "continent": "Africa",
+   "iso": "CIV",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "COD": {
+   "name": "Democratic Republic of the Congo",
+   "continent": "Africa",
+   "iso": "COD",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "DJI": {
+   "name": "Djibouti",
+   "continent": "Africa",
+   "iso": "DJI",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "EGY": {
+   "name": "Egypt",
+   "continent": "Africa",
+   "iso": "EGY",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "cokendolpher-1990",
+     "scope": null
+    }
+   ]
+  },
+  "GNQ": {
+   "name": "Equatorial Guinea",
+   "continent": "Africa",
+   "iso": "GNQ",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "ERI": {
+   "name": "Eritrea",
+   "continent": "Africa",
+   "iso": "ERI",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    }
+   ]
+  },
+  "SWZ": {
+   "name": "Eswatini/Swaziland",
+   "continent": "Africa",
+   "iso": "SWZ",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "ETH": {
+   "name": "Ethiopia",
+   "continent": "Africa",
+   "iso": "ETH",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "GAB": {
+   "name": "Gabon",
+   "continent": "Africa",
+   "iso": "GAB",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "GMB": {
+   "name": "Gambia",
+   "continent": "Africa",
+   "iso": "GMB",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "GHA": {
+   "name": "Ghana",
+   "continent": "Africa",
+   "iso": "GHA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "GIN": {
+   "name": "Guinea",
+   "continent": "Africa",
+   "iso": "GIN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "GNB": {
+   "name": "Guinea-Bissau",
+   "continent": "Africa",
+   "iso": "GNB",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "KEN": {
+   "name": "Kenya",
+   "continent": "Africa",
+   "iso": "KEN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "LSO": {
+   "name": "Lesotho",
+   "continent": "Africa",
+   "iso": "LSO",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "LBR": {
+   "name": "Liberia",
+   "continent": "Africa",
+   "iso": "LBR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "LBY": {
+   "name": "Libya",
+   "continent": "Africa",
+   "iso": "LBY",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    }
+   ]
+  },
+  "MDG": {
+   "name": "Madagascar",
+   "continent": "Africa",
+   "iso": "MDG",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "lawrence-1959",
+     "scope": null
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "MWI": {
+   "name": "Malawi",
+   "continent": "Africa",
+   "iso": "MWI",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "MLI": {
+   "name": "Mali",
+   "continent": "Africa",
+   "iso": "MLI",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "MRT": {
+   "name": "Mauritania",
+   "continent": "Africa",
+   "iso": "MRT",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MUS": {
+   "name": "Mauritius",
+   "continent": "Africa",
+   "iso": "MUS",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "MYT": {
+   "name": "Mayotte",
+   "continent": "Africa",
+   "iso": "MYT",
+   "status": "Overseas Department/Region",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MAR": {
+   "name": "Morocco",
+   "continent": "Africa",
+   "iso": "MAR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "lepiney-1940",
+     "scope": "outd."
+    },
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    }
+   ]
+  },
+  "MOZ": {
+   "name": "Mozambique",
+   "continent": "Africa",
+   "iso": "MOZ",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "NAM": {
+   "name": "Namibia",
+   "continent": "Africa",
+   "iso": "NAM",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "NER": {
+   "name": "Niger",
+   "continent": "Africa",
+   "iso": "NER",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "NGA": {
+   "name": "Nigeria",
+   "continent": "Africa",
+   "iso": "NGA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "RWA": {
+   "name": "Rwanda",
+   "continent": "Africa",
+   "iso": "RWA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "REU": {
+   "name": "Réunion",
+   "continent": "Africa",
+   "iso": "REU",
+   "status": "Overseas Department/Region",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "SHN": {
+   "name": "Saint Helena, Ascension and Tristan da Cunha",
+   "continent": "Africa",
+   "iso": "SHN",
+   "status": "British Overseas Territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "SEN": {
+   "name": "Senegal",
+   "continent": "Africa",
+   "iso": "SEN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "SYC": {
+   "name": "Seychelles",
+   "continent": "Africa",
+   "iso": "SYC",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    },
+    {
+     "refKey": "gerlach-2010",
+     "scope": null
+    }
+   ]
+  },
+  "SLE": {
+   "name": "Sierra Leone",
+   "continent": "Africa",
+   "iso": "SLE",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "SOM": {
+   "name": "Somalia",
+   "continent": "Africa",
+   "iso": "SOM",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "ZAF": {
+   "name": "South Africa",
+   "continent": "Africa",
+   "iso": "ZAF",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "lawrence-1931",
+     "scope": null
+    },
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    },
+    {
+     "refKey": "lotz-2009",
+     "scope": null
+    }
+   ]
+  },
+  "SSD": {
+   "name": "South Sudan",
+   "continent": "Africa",
+   "iso": "SSD",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "SDN": {
+   "name": "Sudan",
+   "continent": "Africa",
+   "iso": "SDN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    }
+   ]
+  },
+  "STP": {
+   "name": "São Tomé and Príncipe",
+   "continent": "Africa",
+   "iso": "STP",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "TZA": {
+   "name": "Tanzania",
+   "continent": "Africa",
+   "iso": "TZA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "TGO": {
+   "name": "Togo",
+   "continent": "Africa",
+   "iso": "TGO",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "TUN": {
+   "name": "Tunisia",
+   "continent": "Africa",
+   "iso": "TUN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "pavesi-1880",
+     "scope": "outd."
+    },
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    }
+   ]
+  },
+  "UGA": {
+   "name": "Uganda",
+   "continent": "Africa",
+   "iso": "UGA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "ESH": {
+   "name": "Western Sahara",
+   "continent": "Africa",
+   "iso": "ESH",
+   "status": "Disputed Territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "ZMB": {
+   "name": "Zambia",
+   "continent": "Africa",
+   "iso": "ZMB",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "ZWE": {
+   "name": "Zimbabwe",
+   "continent": "Africa",
+   "iso": "ZWE",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1984",
+     "scope": "Phalangiidae only"
+    },
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "AFG": {
+   "name": "Afghanistan",
+   "continent": "Asia",
+   "iso": "AFG",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "ARM": {
+   "name": "Armenia",
+   "continent": "Asia",
+   "iso": "ARM",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "AZE": {
+   "name": "Azerbaijan",
+   "continent": "Asia",
+   "iso": "AZE",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "snegovaya-2004",
+     "scope": null
+    }
+   ]
+  },
+  "BHR": {
+   "name": "Bahrain",
+   "continent": "Asia",
+   "iso": "BHR",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "BGD": {
+   "name": "Bangladesh",
+   "continent": "Asia",
+   "iso": "BGD",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "BTN": {
+   "name": "Bhutan",
+   "continent": "Asia",
+   "iso": "BTN",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "BRN": {
+   "name": "Brunei",
+   "continent": "Asia",
+   "iso": "BRN",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "KHM": {
+   "name": "Cambodia",
+   "continent": "Asia",
+   "iso": "KHM",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "CHN": {
+   "name": "China/People's",
+   "continent": "Asia",
+   "iso": "CHN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "wang-1953",
+     "scope": null
+    },
+    {
+     "refKey": "li-and-song-1993",
+     "scope": null
+    }
+   ]
+  },
+  "CXR": {
+   "name": "Christmas Island",
+   "continent": "Asia",
+   "iso": "CXR",
+   "status": "External Territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "CCK": {
+   "name": "Cocos",
+   "continent": "Asia",
+   "iso": "CCK",
+   "status": "External Territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "GEO": {
+   "name": "Georgia",
+   "continent": "Asia",
+   "iso": "GEO",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "modebadze-et-al-2023",
+     "scope": null
+    }
+   ]
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "continent": "Asia",
+   "iso": "HKG",
+   "status": "Special Administrative Region",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "IND": {
+   "name": "India",
+   "continent": "Asia",
+   "iso": "IND",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "IDN": {
+   "name": "Indonesia",
+   "continent": "Asia",
+   "iso": "IDN",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "IRN": {
+   "name": "Iran",
+   "continent": "Asia",
+   "iso": "IRN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "snegovaya-et-al-2018",
+     "scope": null
+    },
+    {
+     "refKey": "al-khazali-and-kachel-2024",
+     "scope": null
+    }
+   ]
+  },
+  "IRQ": {
+   "name": "Iraq",
+   "continent": "Asia",
+   "iso": "IRQ",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "al-khazali-and-kachel-2024",
+     "scope": null
+    }
+   ]
+  },
+  "ISR": {
+   "name": "Israel",
+   "continent": "Asia",
+   "iso": "ISR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "snegovaya-2008",
+     "scope": null
+    }
+   ]
+  },
+  "JPN": {
+   "name": "Japan",
+   "continent": "Asia",
+   "iso": "JPN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "tsurusaki-1993",
+     "scope": null
+    }
+   ]
+  },
+  "JOR": {
+   "name": "Jordan",
+   "continent": "Asia",
+   "iso": "JOR",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "KAZ": {
+   "name": "Kazakhstan",
+   "continent": "Asia",
+   "iso": "KAZ",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "KWT": {
+   "name": "Kuwait",
+   "continent": "Asia",
+   "iso": "KWT",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "KGZ": {
+   "name": "Kyrgyzstan",
+   "continent": "Asia",
+   "iso": "KGZ",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "LAO": {
+   "name": "Laos",
+   "continent": "Asia",
+   "iso": "LAO",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "LBN": {
+   "name": "Lebanon",
+   "continent": "Asia",
+   "iso": "LBN",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MAC": {
+   "name": "Macau",
+   "continent": "Asia",
+   "iso": "MAC",
+   "status": "Special Administrative Region",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MYS": {
+   "name": "Malaysia",
+   "continent": "Asia",
+   "iso": "MYS",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kamarulzaman-et-al-2017",
+     "scope": "extremely incompl."
+    }
+   ]
+  },
+  "MDV": {
+   "name": "Maldives",
+   "continent": "Asia",
+   "iso": "MDV",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MNG": {
+   "name": "Mongolia",
+   "continent": "Asia",
+   "iso": "MNG",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MMR": {
+   "name": "Myanmar",
+   "continent": "Asia",
+   "iso": "MMR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "thorell-1889",
+     "scope": "outd."
+    }
+   ]
+  },
+  "NPL": {
+   "name": "Nepal",
+   "continent": "Asia",
+   "iso": "NPL",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "PRK": {
+   "name": "North Korea/ Korea, Democratic People's Republic of",
+   "continent": "Asia",
+   "iso": "PRK",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "OMN": {
+   "name": "Oman",
+   "continent": "Asia",
+   "iso": "OMN",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "PAK": {
+   "name": "Pakistan",
+   "continent": "Asia",
+   "iso": "PAK",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "PSE": {
+   "name": "Palestine",
+   "continent": "Asia",
+   "iso": "PSE",
+   "status": "Partially Recognized Self- governing State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "PHL": {
+   "name": "Philippines",
+   "continent": "Asia",
+   "iso": "PHL",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "QAT": {
+   "name": "Qatar",
+   "continent": "Asia",
+   "iso": "QAT",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "SAU": {
+   "name": "Saudi Arabia",
+   "continent": "Asia",
+   "iso": "SAU",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "SGP": {
+   "name": "Singapore",
+   "continent": "Asia",
+   "iso": "SGP",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "KOR": {
+   "name": "South Korea/Korea, Republic of",
+   "continent": "Asia",
+   "iso": "KOR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kim-et-al-2006",
+     "scope": null
+    }
+   ]
+  },
+  "LKA": {
+   "name": "Sri Lanka",
+   "continent": "Asia",
+   "iso": "LKA",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "SYR": {
+   "name": "Syria",
+   "continent": "Asia",
+   "iso": "SYR",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "TWN": {
+   "name": "Taiwan",
+   "continent": "Asia",
+   "iso": "TWN",
+   "status": "Partially Recognized Self- governing State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "wang-1953",
+     "scope": null
+    },
+    {
+     "refKey": "li-and-song-1993",
+     "scope": null
+    }
+   ]
+  },
+  "TJK": {
+   "name": "Tajikistan",
+   "continent": "Asia",
+   "iso": "TJK",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "THA": {
+   "name": "Thailand",
+   "continent": "Asia",
+   "iso": "THA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "suzuki-1985a",
+     "scope": null
+    }
+   ]
+  },
+  "TKM": {
+   "name": "Turkmenistan",
+   "continent": "Asia",
+   "iso": "TKM",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "ARE": {
+   "name": "United Arab Emirates",
+   "continent": "Asia",
+   "iso": "ARE",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "UZB": {
+   "name": "Uzbekistan",
+   "continent": "Asia",
+   "iso": "UZB",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "VNM": {
+   "name": "Vietnam",
+   "continent": "Asia",
+   "iso": "VNM",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "YEM": {
+   "name": "Yemen",
+   "continent": "Asia",
+   "iso": "YEM",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1992",
+     "scope": "except Phalangiidae"
+    }
+   ]
+  },
+  "AIA": {
+   "name": "Anguilla",
+   "continent": "Central America & West Indies",
+   "iso": "AIA",
+   "status": "British Overseas Territory",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "ATG": {
+   "name": "Antigua and Barbuda",
+   "continent": "Central America & West Indies",
+   "iso": "ATG",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "ABW": {
+   "name": "Aruba",
+   "continent": "Central America & West Indies",
+   "iso": "ABW",
+   "status": "Constituent Country",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "BHS": {
+   "name": "Bahamas",
+   "continent": "Central America & West Indies",
+   "iso": "BHS",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "BRB": {
+   "name": "Barbados",
+   "continent": "Central America & West Indies",
+   "iso": "BRB",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "BLZ": {
+   "name": "Belize",
+   "continent": "Central America & West Indies",
+   "iso": "BLZ",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "BMU": {
+   "name": "Bermuda",
+   "continent": "Central America & West Indies",
+   "iso": "BMU",
+   "status": "British Overseas Territory",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "BES": {
+   "name": "Bonaire, Sint Eustatius, and Saba",
+   "continent": "Central America & West Indies",
+   "iso": "BES",
+   "status": "Special Municipality of the Netherlands",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "CYM": {
+   "name": "Cayman Islands",
+   "continent": "Central America & West Indies",
+   "iso": "CYM",
+   "status": "British Overseas Territory",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "CRI": {
+   "name": "Costa Rica",
+   "continent": "Central America & West Indies",
+   "iso": "CRI",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "CUB": {
+   "name": "Cuba",
+   "continent": "Central America & West Indies",
+   "iso": "CUB",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    },
+    {
+     "refKey": "armas-et-al-2017",
+     "scope": null
+    }
+   ]
+  },
+  "CUW": {
+   "name": "Curaçao",
+   "continent": "Central America & West Indies",
+   "iso": "CUW",
+   "status": "Constituent Country",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "DMA": {
+   "name": "Dominica",
+   "continent": "Central America & West Indies",
+   "iso": "DMA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "DOM": {
+   "name": "Dominican Republic",
+   "continent": "Central America & West Indies",
+   "iso": "DOM",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "SLV": {
+   "name": "El Salvador",
+   "continent": "Central America & West Indies",
+   "iso": "SLV",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "GRD": {
+   "name": "Grenada",
+   "continent": "Central America & West Indies",
+   "iso": "GRD",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "GLP": {
+   "name": "Guadeloupe",
+   "continent": "Central America & West Indies",
+   "iso": "GLP",
+   "status": "Overseas Department/Region",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "GTM": {
+   "name": "Guatemala",
+   "continent": "Central America & West Indies",
+   "iso": "GTM",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    },
+    {
+     "refKey": "escobar-anleu-2020",
+     "scope": null
+    }
+   ]
+  },
+  "HTI": {
+   "name": "Haiti",
+   "continent": "Central America & West Indies",
+   "iso": "HTI",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "HND": {
+   "name": "Honduras",
+   "continent": "Central America & West Indies",
+   "iso": "HND",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "JAM": {
+   "name": "Jamaica",
+   "continent": "Central America & West Indies",
+   "iso": "JAM",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "MTQ": {
+   "name": "Martinique",
+   "continent": "Central America & West Indies",
+   "iso": "MTQ",
+   "status": "Overseas Department/Region",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "MSR": {
+   "name": "Montserrat",
+   "continent": "Central America & West Indies",
+   "iso": "MSR",
+   "status": "British Overseas Territory",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "NIC": {
+   "name": "Nicaragua",
+   "continent": "Central America & West Indies",
+   "iso": "NIC",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "PAN": {
+   "name": "Panama",
+   "continent": "Central America & West Indies",
+   "iso": "PAN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "PRI": {
+   "name": "Puerto Rico",
+   "continent": "Central America & West Indies",
+   "iso": "PRI",
+   "status": "Unincorporated Territory",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "BLM": {
+   "name": "Saint Barthélemy",
+   "continent": "Central America & West Indies",
+   "iso": "BLM",
+   "status": "Overseas Collectivity",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "KNA": {
+   "name": "Saint Kitts and Nevis",
+   "continent": "Central America & West Indies",
+   "iso": "KNA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "LCA": {
+   "name": "Saint Lucia",
+   "continent": "Central America & West Indies",
+   "iso": "LCA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "MAF": {
+   "name": "Saint Martin",
+   "continent": "Central America & West Indies",
+   "iso": "MAF",
+   "status": "Overseas Collectivity",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "VCT": {
+   "name": "Saint Vincent and the Grenadines",
+   "continent": "Central America & West Indies",
+   "iso": "VCT",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "SXM": {
+   "name": "Sint Maarten",
+   "continent": "Central America & West Indies",
+   "iso": "SXM",
+   "status": "Constituent Country",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "TCA": {
+   "name": "Turks and Caicos Islands",
+   "continent": "Central America & West Indies",
+   "iso": "TCA",
+   "status": "British Overseas Territory",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "VIR": {
+   "name": "U.S. Virgin Islands",
+   "continent": "Central America & West Indies",
+   "iso": "VIR",
+   "status": "Unincorporated Territory",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "VGB": {
+   "name": "Virgin Islands, British",
+   "continent": "Central America & West Indies",
+   "iso": "VGB",
+   "status": "British Overseas Territory",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "RUS": {
+   "name": "Russia/Russian Federation",
+   "continent": "Eurasia",
+   "iso": "RUS",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "redikortsev-1936",
+     "scope": null
+    },
+    {
+     "refKey": "starega-1978",
+     "scope": null
+    }
+   ]
+  },
+  "TUR": {
+   "name": "Turkey",
+   "continent": "Eurasia",
+   "iso": "TUR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "bayram-et-al-2010",
+     "scope": null
+    },
+    {
+     "refKey": "kurt-et-al-2010",
+     "scope": null
+    },
+    {
+     "refKey": "kurt-2014c",
+     "scope": null
+    }
+   ]
+  },
+  "ALB": {
+   "name": "Albania",
+   "continent": "Europe",
+   "iso": "ALB",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "mitov-2000",
+     "scope": null
+    }
+   ]
+  },
+  "AND": {
+   "name": "Andorra",
+   "continent": "Europe",
+   "iso": "AND",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "AUT": {
+   "name": "Austria",
+   "continent": "Europe",
+   "iso": "AUT",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kritscher-1956",
+     "scope": null
+    },
+    {
+     "refKey": "komposch-and-gruber-2004",
+     "scope": null
+    },
+    {
+     "refKey": "komposch-2011",
+     "scope": null
+    }
+   ]
+  },
+  "PT-20": {
+   "name": "Azores",
+   "continent": "Europe",
+   "iso": "PT-20",
+   "status": "Autonomous Region of Portugal",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kauri-1963",
+     "scope": null
+    }
+   ]
+  },
+  "BLR": {
+   "name": "Belarus",
+   "continent": "Europe",
+   "iso": "BLR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1978",
+     "scope": null
+    },
+    {
+     "refKey": "shavanova-2004",
+     "scope": null
+    }
+   ]
+  },
+  "BEL": {
+   "name": "Belgium",
+   "continent": "Europe",
+   "iso": "BEL",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "vanhercke-2010",
+     "scope": null
+    },
+    {
+     "refKey": "vanhercke-2018",
+     "scope": null
+    }
+   ]
+  },
+  "BIH": {
+   "name": "Bosnia and Herzegovina",
+   "continent": "Europe",
+   "iso": "BIH",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "novak-2005",
+     "scope": null
+    }
+   ]
+  },
+  "BGR": {
+   "name": "Bulgaria",
+   "continent": "Europe",
+   "iso": "BGR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1976b",
+     "scope": null
+    }
+   ]
+  },
+  "ES-CN": {
+   "name": "Canary Islands",
+   "continent": "Europe",
+   "iso": "ES-CN",
+   "status": "Autonomous Community of Spain",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "HRV": {
+   "name": "Croatia",
+   "continent": "Europe",
+   "iso": "HRV",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "novak-2004",
+     "scope": null
+    }
+   ]
+  },
+  "CYP": {
+   "name": "Cyprus",
+   "continent": "Europe",
+   "iso": "CYP",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "CZE": {
+   "name": "Czechia /Czech Republic",
+   "continent": "Europe",
+   "iso": "CZE",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "klimes-2000",
+     "scope": null
+    },
+    {
+     "refKey": "bezdgcka-2008",
+     "scope": null
+    }
+   ]
+  },
+  "DNK": {
+   "name": "Denmark",
+   "continent": "Europe",
+   "iso": "DNK",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "toft-2004",
+     "scope": null
+    },
+    {
+     "refKey": "enghoff-et-al-2014",
+     "scope": null
+    }
+   ]
+  },
+  "EST": {
+   "name": "Estonia",
+   "continent": "Europe",
+   "iso": "EST",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "tomasson-et-al-2014",
+     "scope": null
+    }
+   ]
+  },
+  "FRO": {
+   "name": "Faroe Islands",
+   "continent": "Europe",
+   "iso": "FRO",
+   "status": "Autonomous territory",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kauri-1980",
+     "scope": null
+    },
+    {
+     "refKey": "bezdgcka-et-al-2017",
+     "scope": null
+    }
+   ]
+  },
+  "FIN": {
+   "name": "Finland",
+   "continent": "Europe",
+   "iso": "FIN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "uddstrom-et-al-2013",
+     "scope": null
+    },
+    {
+     "refKey": "uddstrom-and-rinne-2016",
+     "scope": null
+    }
+   ]
+  },
+  "FRA": {
+   "name": "France",
+   "continent": "Europe",
+   "iso": "FRA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "delfosse-2004",
+     "scope": "metrop. only"
+    },
+    {
+     "refKey": "delfosse-2017",
+     "scope": null
+    }
+   ]
+  },
+  "DEU": {
+   "name": "Germany",
+   "continent": "Europe",
+   "iso": "DEU",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "bliss-and-martens-1995",
+     "scope": null
+    },
+    {
+     "refKey": "blick-and-komposch-2004",
+     "scope": null
+    },
+    {
+     "refKey": "muster-et-al-2016",
+     "scope": null
+    }
+   ]
+  },
+  "GIB": {
+   "name": "Gibraltar",
+   "continent": "Europe",
+   "iso": "GIB",
+   "status": "British Overseas Territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "GRC": {
+   "name": "Greece",
+   "continent": "Europe",
+   "iso": "GRC",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "pavesi-1878",
+     "scope": "badly outd."
+    }
+   ]
+  },
+  "HUN": {
+   "name": "Hungary",
+   "continent": "Europe",
+   "iso": "HUN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "komposch-2004",
+     "scope": null
+    },
+    {
+     "refKey": "lengyel-and-muranyi-2006",
+     "scope": null
+    },
+    {
+     "refKey": "lengyel-2010",
+     "scope": null
+    }
+   ]
+  },
+  "ISL": {
+   "name": "Iceland",
+   "continent": "Europe",
+   "iso": "ISL",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "bezdgcka-et-al-2017",
+     "scope": null
+    }
+   ]
+  },
+  "IRL": {
+   "name": "Ireland",
+   "continent": "Europe",
+   "iso": "IRL",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "pack-beresford-1926",
+     "scope": "outd."
+    },
+    {
+     "refKey": "cawley-2002",
+     "scope": null
+    },
+    {
+     "refKey": "cawley-2021",
+     "scope": null
+    }
+   ]
+  },
+  "ITA": {
+   "name": "Italy",
+   "continent": "Europe",
+   "iso": "ITA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "chemini-1995",
+     "scope": null
+    },
+    {
+     "refKey": "pantini-and-isaia-2019",
+     "scope": null
+    }
+   ]
+  },
+  "XKX": {
+   "name": "Kosovo",
+   "continent": "Europe",
+   "iso": "XKX",
+   "status": "Partially Recognized Self- governing State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "LVA": {
+   "name": "Latvia",
+   "continent": "Europe",
+   "iso": "LVA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "tumss-1963",
+     "scope": null
+    },
+    {
+     "refKey": "spungis-2008",
+     "scope": null
+    }
+   ]
+  },
+  "LIE": {
+   "name": "Liechtenstein",
+   "continent": "Europe",
+   "iso": "LIE",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "LTU": {
+   "name": "Lithuania",
+   "continent": "Europe",
+   "iso": "LTU",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "LUX": {
+   "name": "Luxembourg",
+   "continent": "Europe",
+   "iso": "LUX",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "muster-2007",
+     "scope": null
+    },
+    {
+     "refKey": "muster-and-meyer-2014",
+     "scope": null
+    }
+   ]
+  },
+  "MKD": {
+   "name": "Macedonia/North Macedonia",
+   "continent": "Europe",
+   "iso": "MKD",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "PT-30": {
+   "name": "Madeira",
+   "continent": "Europe",
+   "iso": "PT-30",
+   "status": "Autonomous Region of Portugal",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "schenkel-1939",
+     "scope": null
+    }
+   ]
+  },
+  "MLT": {
+   "name": "Malta",
+   "continent": "Europe",
+   "iso": "MLT",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "pfliegler-et-al-2017",
+     "scope": null
+    }
+   ]
+  },
+  "MDA": {
+   "name": "Moldova",
+   "continent": "Europe",
+   "iso": "MDA",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MCO": {
+   "name": "Monaco",
+   "continent": "Europe",
+   "iso": "MCO",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MNE": {
+   "name": "Montenegro",
+   "continent": "Europe",
+   "iso": "MNE",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "nosek-1904",
+     "scope": null
+    },
+    {
+     "refKey": "karaman-1995",
+     "scope": "gen. only"
+    }
+   ]
+  },
+  "NLD": {
+   "name": "Netherlands",
+   "continent": "Europe",
+   "iso": "NLD",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "wijnhoven-2005",
+     "scope": null
+    },
+    {
+     "refKey": "wijnhoven-2009",
+     "scope": null
+    }
+   ]
+  },
+  "NOR": {
+   "name": "Norway",
+   "continent": "Europe",
+   "iso": "NOR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "bezdgcka-et-al-2017",
+     "scope": null
+    }
+   ]
+  },
+  "POL": {
+   "name": "Poland",
+   "continent": "Europe",
+   "iso": "POL",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "rafalski-and-starega-1997",
+     "scope": null
+    },
+    {
+     "refKey": "winiarska-2008",
+     "scope": null
+    }
+   ]
+  },
+  "PRT": {
+   "name": "Portugal",
+   "continent": "Europe",
+   "iso": "PRT",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "prieto-2003",
+     "scope": null
+    },
+    {
+     "refKey": "prieto-2008",
+     "scope": null
+    }
+   ]
+  },
+  "ROU": {
+   "name": "Romania",
+   "continent": "Europe",
+   "iso": "ROU",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "babalean-2005",
+     "scope": null
+    }
+   ]
+  },
+  "SMR": {
+   "name": "San Marino",
+   "continent": "Europe",
+   "iso": "SMR",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "SRB": {
+   "name": "Serbia",
+   "continent": "Europe",
+   "iso": "SRB",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "karaman-1995",
+     "scope": "gen. only"
+    }
+   ]
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "continent": "Europe",
+   "iso": "SVK",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "klimes-2000",
+     "scope": null
+    }
+   ]
+  },
+  "SVN": {
+   "name": "Slovenia",
+   "continent": "Europe",
+   "iso": "SVN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "novak-et-al-2006",
+     "scope": null
+    }
+   ]
+  },
+  "ESP": {
+   "name": "Spain",
+   "continent": "Europe",
+   "iso": "ESP",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "prieto-2003",
+     "scope": null
+    },
+    {
+     "refKey": "prieto-2008",
+     "scope": null
+    }
+   ]
+  },
+  "SJM": {
+   "name": "Svalbard",
+   "continent": "Europe",
+   "iso": "SJM",
+   "status": "Special Territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "SWE": {
+   "name": "Sweden",
+   "continent": "Europe",
+   "iso": "SWE",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "bezdgcka-et-al-2017",
+     "scope": null
+    }
+   ]
+  },
+  "CHE": {
+   "name": "Switzerland",
+   "continent": "Europe",
+   "iso": "CHE",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "tedeschi-and-sciaky-1996",
+     "scope": "cisalpine only"
+    }
+   ]
+  },
+  "UKR": {
+   "name": "Ukraine",
+   "continent": "Europe",
+   "iso": "UKR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "starega-1978",
+     "scope": null
+    }
+   ]
+  },
+  "GBR": {
+   "name": "United Kingdom",
+   "continent": "Europe",
+   "iso": "GBR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "hillyard-2005",
+     "scope": null
+    },
+    {
+     "refKey": "davidson-2019",
+     "scope": null
+    }
+   ]
+  },
+  "VAT": {
+   "name": "Vatican City",
+   "continent": "Europe",
+   "iso": "VAT",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "CAN": {
+   "name": "Canada",
+   "continent": "North America",
+   "iso": "CAN",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    },
+    {
+     "refKey": "shultz-2019",
+     "scope": null
+    }
+   ]
+  },
+  "GRL": {
+   "name": "Greenland",
+   "continent": "North America",
+   "iso": "GRL",
+   "status": "Autonomous territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MEX": {
+   "name": "Mexico",
+   "continent": "North America",
+   "iso": "MEX",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-and-cokendolpher-2000",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "SPM": {
+   "name": "Saint Pierre and Miquelon",
+   "continent": "North America",
+   "iso": "SPM",
+   "status": "Overseas Collectivity",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "USA": {
+   "name": "United States of America",
+   "continent": "North America",
+   "iso": "USA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-lee-1993",
+     "scope": "Cyph., Eupn & Dyspn. only"
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "ASM": {
+   "name": "American Samoa",
+   "continent": "Oceania",
+   "iso": "ASM",
+   "status": "Unincorporated Territory of the United States",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "AUS": {
+   "name": "Australia",
+   "continent": "Oceania",
+   "iso": "AUS",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "forster-1949a",
+     "scope": null
+    },
+    {
+     "refKey": "abrs-2003",
+     "scope": null
+    }
+   ]
+  },
+  "COK": {
+   "name": "Cook Islands",
+   "continent": "Oceania",
+   "iso": "COK",
+   "status": "Self-Governing State in Free Association",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "FJI": {
+   "name": "Fiji",
+   "continent": "Oceania",
+   "iso": "FJI",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "PYF": {
+   "name": "French Polynesia",
+   "continent": "Oceania",
+   "iso": "PYF",
+   "status": "Overseas Collectivity",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "GUM": {
+   "name": "Guam",
+   "continent": "Oceania",
+   "iso": "GUM",
+   "status": "Autonomous territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "KIR": {
+   "name": "Kiribati",
+   "continent": "Oceania",
+   "iso": "KIR",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MHL": {
+   "name": "Marshall Islands",
+   "continent": "Oceania",
+   "iso": "MHL",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "FSM": {
+   "name": "Micronesia",
+   "continent": "Oceania",
+   "iso": "FSM",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "NRU": {
+   "name": "Nauru",
+   "continent": "Oceania",
+   "iso": "NRU",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "NCL": {
+   "name": "New Caledonia",
+   "continent": "Oceania",
+   "iso": "NCL",
+   "status": "Special Collectivity",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "NZL": {
+   "name": "New Zealand",
+   "continent": "Oceania",
+   "iso": "NZL",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "forster-1948b",
+     "scope": "Cyph. only"
+    },
+    {
+     "refKey": "forster-1954",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "NIU": {
+   "name": "Niue",
+   "continent": "Oceania",
+   "iso": "NIU",
+   "status": "Self-Governing State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "NFK": {
+   "name": "Norfolk Island",
+   "continent": "Oceania",
+   "iso": "NFK",
+   "status": "External Territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "MNP": {
+   "name": "Northern Mariana Islands",
+   "continent": "Oceania",
+   "iso": "MNP",
+   "status": "Unincorporated Territory of the United States",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "PLW": {
+   "name": "Palau",
+   "continent": "Oceania",
+   "iso": "PLW",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "PNG": {
+   "name": "Papua New Guinea",
+   "continent": "Oceania",
+   "iso": "PNG",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "PCN": {
+   "name": "Pitcairn",
+   "continent": "Oceania",
+   "iso": "PCN",
+   "status": "British Overseas Territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "WSM": {
+   "name": "Samoa",
+   "continent": "Oceania",
+   "iso": "WSM",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "SLB": {
+   "name": "Solomon Islands",
+   "continent": "Oceania",
+   "iso": "SLB",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "TLS": {
+   "name": "Timor-Leste",
+   "continent": "Oceania",
+   "iso": "TLS",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "TKL": {
+   "name": "Tokelau",
+   "continent": "Oceania",
+   "iso": "TKL",
+   "status": "Dependent Territory",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "TON": {
+   "name": "Tonga",
+   "continent": "Oceania",
+   "iso": "TON",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "TUV": {
+   "name": "Tuvalu",
+   "continent": "Oceania",
+   "iso": "TUV",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "UMI": {
+   "name": "United States Minor Outlying Islands",
+   "continent": "Oceania",
+   "iso": "UMI",
+   "status": "Unincorporated Territory of the United States",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "VUT": {
+   "name": "Vanuatu",
+   "continent": "Oceania",
+   "iso": "VUT",
+   "status": "Sovereign State",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "WLF": {
+   "name": "Wallis and Futuna",
+   "continent": "Oceania",
+   "iso": "WLF",
+   "status": "Overseas Collectivity",
+   "hasChecklist": false,
+   "checklists": []
+  },
+  "ARG": {
+   "name": "Argentina",
+   "continent": "South America",
+   "iso": "ARG",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "mello-leitao-1939",
+     "scope": "outd."
+    },
+    {
+     "refKey": "acosta-and-maury-1998",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    },
+    {
+     "refKey": "acosta-and-perez-gonzalez-2023",
+     "scope": null
+    }
+   ]
+  },
+  "BOL": {
+   "name": "Bolivia",
+   "continent": "South America",
+   "iso": "BOL",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "BRA": {
+   "name": "Brazil",
+   "continent": "South America",
+   "iso": "BRA",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "mello-leitao-1932",
+     "scope": "outd."
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "CHL": {
+   "name": "Chile",
+   "continent": "South America",
+   "iso": "CHL",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cekalovic-1986",
+     "scope": "outd."
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    },
+    {
+     "refKey": "perez-schultheiss-2021",
+     "scope": null
+    }
+   ]
+  },
+  "COL": {
+   "name": "Colombia",
+   "continent": "South America",
+   "iso": "COL",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    },
+    {
+     "refKey": "villarreal-et-al-2023",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "ECU": {
+   "name": "Ecuador",
+   "continent": "South America",
+   "iso": "ECU",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "FLK": {
+   "name": "Falkland Islands/Islas Malvinas",
+   "continent": "South America",
+   "iso": "FLK",
+   "status": "British Overseas Territory",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    },
+    {
+     "refKey": "lavery-2017",
+     "scope": null
+    }
+   ]
+  },
+  "GUF": {
+   "name": "French Guiana",
+   "continent": "South America",
+   "iso": "GUF",
+   "status": "Overseas Department/Region",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "caporiacco-1948",
+     "scope": "outd."
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "GUY": {
+   "name": "Guyana",
+   "continent": "South America",
+   "iso": "GUY",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "caporiacco-1948",
+     "scope": "outd."
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "PRY": {
+   "name": "Paraguay",
+   "continent": "South America",
+   "iso": "PRY",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "soares-and-soares-1985",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "PER": {
+   "name": "Peru",
+   "continent": "South America",
+   "iso": "PER",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "SUR": {
+   "name": "Suriname",
+   "continent": "South America",
+   "iso": "SUR",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "caporiacco-1948",
+     "scope": "outd."
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "TTO": {
+   "name": "Trinidad and Tobago",
+   "continent": "South America",
+   "iso": "TTO",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "cokendolpher-and-camilo-rivera-1989",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "URY": {
+   "name": "Uruguay",
+   "continent": "South America",
+   "iso": "URY",
+   "status": "Sovereign State",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "capocasale-2003",
+     "scope": null
+    },
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  },
+  "VEN": {
+   "name": "Venezuela",
+   "continent": "South America",
+   "iso": "VEN",
+   "status": "Sovereign State 1991, is not recognized since 1960, is 1948, is not recognized People's Republic representative of Council. Not 1948, is not",
+   "hasChecklist": true,
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    }
+   ]
+  }
+ },
+ "subnational": {
+  "BR": {
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    },
+    {
+     "refKey": "kury-kury-oliveira-2024",
+     "scope": null
+    }
+   ]
+  },
+  "US": {
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    },
+    {
+     "refKey": "kury-kury-oliveira-2024",
+     "scope": null
+    }
+   ]
+  },
+  "VE": {
+   "checklists": [
+    {
+     "refKey": "kury-2003",
+     "scope": "Lan. only"
+    },
+    {
+     "refKey": "kury-kury-oliveira-2024",
+     "scope": null
+    }
+   ]
+  },
+  "ID": {
+   "checklists": [
+    {
+     "refKey": "kury-kury-oliveira-2024",
+     "scope": null
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faucherium — Opiliones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3eddf; --surface:#fbf8f1; --ink:#1b2a22; --ink-soft:#5c6b60;
+  --gold:#a9782b; --gold-soft:#d8b877; --line:rgba(27,42,34,.12);
+  --ring-track:rgba(27,42,34,.10);
+  --shadow:0 1px 2px rgba(27,42,34,.06), 0 8px 24px rgba(27,42,34,.06);
+}
+html[data-tema="noite"]{
+  --paper:#131e18; --surface:#1c2a22; --ink:#ede7d6; --ink-soft:#9db0a4;
+  --gold:#d8b877; --gold-soft:#ebd59a; --line:rgba(237,231,214,.14);
+  --ring-track:rgba(237,231,214,.12);
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 28px rgba(0,0,0,.28);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 20px 80px}
+
+header{display:flex;flex-wrap:wrap;align-items:flex-end;gap:20px;justify-content:space-between;margin-bottom:8px}
+.eyebrow{font-family:"DM Mono",monospace;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+h1{font-family:"Fraunces",serif;font-weight:600;font-size:clamp(2.4rem,6vw,3.9rem);line-height:.98;margin:0;letter-spacing:-.01em}
+h1 .erium{color:var(--gold)}
+.sub{color:var(--ink-soft);margin:6px 0 0;font-size:.98rem;max-width:48ch}
+.toggle{background:var(--surface);border:1px solid var(--line);color:var(--ink);font-family:"DM Mono",monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:8px 14px;border-radius:999px;cursor:pointer;transition:border-color .2s}
+.toggle:hover{border-color:var(--gold)}
+
+.citebox{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:15px 20px;margin:24px 0 0}
+.citebox .ct{font-family:"DM Mono",monospace;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.citebox .cbody{font-size:.86rem;line-height:1.6;color:var(--ink)}
+.citebox .cbody a{color:var(--gold);text-decoration:none;word-break:break-all}
+.citebox .csrc{margin-top:10px;font-size:.77rem;color:var(--ink-soft);line-height:1.5}
+.intro{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:16px 0 0;overflow:hidden}
+.intro>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:13px 20px;user-select:none}
+.intro>summary::-webkit-details-marker{display:none}
+.intro-t{font-family:"DM Mono",monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.intro-x{font-family:"DM Mono",monospace;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);opacity:.7}
+.intro[open]>summary .intro-x::before{content:"▾ "}
+.intro:not([open])>summary .intro-x::before{content:"▸ "}
+.intro:not([open])>summary .intro-x{opacity:.9}
+.intro-body{padding:2px 20px 18px;max-width:64ch}
+.intro-body p{font-size:.92rem;line-height:1.62;color:var(--ink);margin:0 0 10px}
+.intro-body p:last-child{margin-bottom:0}
+.abas{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 0}
+.abas .grupo{font-family:"DM Mono",monospace;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;width:100%;margin:12px 0 -2px}
+.abas .grupo:first-child{margin-top:0}
+.voltar{background:var(--gold);border:none;color:#fff;font-family:"DM Sans",sans-serif;font-weight:700;font-size:.9rem;letter-spacing:.02em;cursor:pointer;padding:13px 24px;margin:0 0 24px;display:inline-flex;align-items:center;gap:10px;border-radius:10px;box-shadow:var(--shadow);transition:transform .15s,filter .15s}
+.voltar:hover{transform:translateX(-3px);filter:brightness(1.08)}
+.voltar .seta{font-size:1.15rem;line-height:1}
+html[data-tema="noite"] .voltar{color:#131e18}
+.tit-mod{font-family:"Fraunces",serif;font-weight:500;font-size:2rem;margin:0 0 4px;line-height:1.1}
+.tit-mod .cod{font-family:"DM Mono",monospace;font-size:.8rem;color:var(--ink-soft);letter-spacing:.1em;margin-left:10px;vertical-align:middle}
+.area.especial{border-style:dashed}
+.area.especial .nome{font-size:1rem}
+.folc{font-size:.72rem;line-height:1.4;color:var(--ink-soft);margin:0 0 12px;font-style:italic;max-width:26ch}
+.folc b{color:var(--ink);font-style:normal;font-weight:600}
+.folc-l{font-size:.78rem;color:var(--ink-soft);font-style:italic;margin-top:6px}
+.folc-l b{color:var(--ink);font-style:normal}
+.remiss{grid-column:1/-1;background:var(--surface);border:1px dashed var(--gold-soft);border-radius:14px;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.remiss .rt{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);width:100%;margin-bottom:2px}
+.remiss p{margin:0;font-size:.83rem;color:var(--ink-soft);width:100%;line-height:1.5}
+.remiss .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.remiss button{background:var(--gold);border:none;color:#fff;font-family:"DM Sans",sans-serif;font-weight:600;font-size:.82rem;padding:9px 16px;border-radius:9px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:filter .15s}
+.remiss button:hover{filter:brightness(1.08)}
+.remiss button .qt{font-family:"DM Mono",monospace;font-size:.72rem;opacity:.85}
+.esq{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:16px 20px;margin:22px 0 0}
+.esq .et{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.esq .ed{font-size:.83rem;color:var(--ink-soft);line-height:1.55;margin-bottom:12px;max-width:76ch}
+.esq .opts{display:flex;gap:8px;flex-wrap:wrap}
+.esq .opt{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 15px;cursor:pointer;text-align:left;font-family:"DM Sans",sans-serif;transition:border-color .15s}
+.esq .opt:hover{border-color:var(--gold-soft)}
+.esq .opt.on{border-color:var(--gold);background:var(--surface);box-shadow:inset 0 0 0 1px var(--gold)}
+.esq .opt .on1{display:block;font-weight:600;font-size:.86rem;color:var(--ink)}
+.esq .opt .on2{display:block;font-family:"DM Mono",monospace;font-size:.68rem;color:var(--ink-soft);margin-top:3px}
+.dendrolink{display:flex;align-items:center;gap:16px;background:var(--surface);border:1px solid var(--line);border-left:3px solid #4a7ba7;border-radius:14px;padding:18px 22px;margin:22px 0 0;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+.dendrolink:hover{transform:translateY(-2px);border-color:var(--gold-soft)}
+.dendrolink .ic{flex:0 0 auto;width:44px;height:44px}
+.dendrolink .tx{min-width:0}
+.dendrolink .h{font-family:"Fraunces",serif;font-size:1.1rem;font-weight:500;margin-bottom:3px}
+.dendrolink .d{font-size:.83rem;color:var(--ink-soft);line-height:1.5}
+.dendrolink .go{margin-left:auto;font-family:"DM Mono",monospace;font-size:.72rem;color:var(--gold);white-space:nowrap}
+.trans{margin-top:12px;font-size:.78rem;color:var(--ink-soft);font-style:italic;line-height:1.5}
+.afin{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:700px){.afin{grid-template-columns:1fr}}
+.afin .pais{min-width:0}
+.afin .pn{font-family:"Fraunces",serif;font-size:1.1rem;margin-bottom:2px}
+.afin .pm{font-family:"DM Mono",monospace;font-size:.66rem;color:var(--ink-soft);margin-bottom:10px}
+.bal{display:flex;height:22px;border-radius:6px;overflow:hidden;margin-bottom:5px;font-family:"DM Mono",monospace;font-size:.62rem}
+.bal .beu{background:#4a7ba7;color:#fff;display:flex;align-items:center;justify-content:center}
+.bal .bas{background:#a9782b;color:#fff;display:flex;align-items:center;justify-content:center}
+.ball{display:flex;justify-content:space-between;font-family:"DM Mono",monospace;font-size:.62rem;color:var(--ink-soft);margin-bottom:12px}
+.vz{list-style:none;margin:0;padding:0}
+.vz li{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:3px 0;font-size:.78rem}
+.vz .vn{display:flex;align-items:center;gap:7px;min-width:0}
+.vz .vn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vz .lado{width:6px;height:6px;border-radius:50%;flex:0 0 auto}
+.vz .lado.eu{background:#4a7ba7} .vz .lado.as{background:#a9782b}
+.vz .barra{display:flex;align-items:center;gap:6px;font-family:"DM Mono",monospace;font-size:.68rem;color:var(--ink-soft)}
+.vz .bb{height:5px;border-radius:3px;background:var(--line)}
+.vz .bb.eu{background:#4a7ba7} .vz .bb.as{background:#a9782b}
+html[data-tema="noite"] .remiss button{color:#131e18}
+.aba{background:var(--surface);border:1.5px solid var(--gold-soft);color:var(--ink);font-weight:600;font-family:"DM Mono",monospace;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;padding:10px 22px;border-radius:999px;cursor:pointer;transition:all .18s;box-shadow:0 1px 3px rgba(27,42,34,.06)}
+.aba:hover{border-color:var(--gold);color:var(--ink);background:var(--paper);transform:translateY(-1px);box-shadow:0 3px 9px rgba(27,42,34,.1)}
+.aba.ativa{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.aba.gh{border-style:dashed;border-color:var(--line);color:var(--ink-soft);font-style:italic;font-weight:500}
+
+.resumo{display:flex;flex-wrap:wrap;margin:20px 0 22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.resumo .item{padding:16px 26px 16px 0;margin-right:26px;border-right:1px solid var(--line)}
+.resumo .item:last-child{border-right:0}
+.resumo .num{font-family:"DM Mono",monospace;font-size:1.8rem;font-weight:500;letter-spacing:-.02em}
+.resumo .lab{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.resumo .num.alt{color:var(--gold)}
+.resumo .hint{font-size:.68rem;color:var(--ink-soft);opacity:.75;margin-top:5px;max-width:24ch;line-height:1.35;text-transform:none;letter-spacing:0}
+.resumo .item{padding-bottom:18px}
+
+.nota{margin-top:34px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:0 0 22px;font-size:.84rem;line-height:1.6;color:var(--ink-soft);max-width:78ch}
+.nota .nt{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.nota b{color:var(--ink);font-weight:600}
+.nota .ex{margin-top:9px;padding-left:13px;border-left:2px solid var(--line);font-style:italic;font-size:.8rem}
+.nota p{margin:0 0 10px}
+.nota p:last-child{margin-bottom:0}
+.nota .cav{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:.79rem;opacity:.9}
+/* --- página de entrada / conciliação --- */
+.entrada{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin:0 0 26px;box-shadow:var(--shadow)}
+.entrada h2{font-family:"Fraunces",serif;font-weight:500;font-size:1.45rem;margin:0 0 6px}
+.entrada .lead{color:var(--ink-soft);font-size:.9rem;margin:0 0 20px;max-width:74ch;line-height:1.6}
+.recon{display:grid;grid-template-columns:auto 1fr auto;gap:0;max-width:640px;font-size:.87rem}
+.recon .r{display:contents}
+.recon .r>*{padding:9px 0;border-bottom:1px solid var(--line)}
+.recon .sig{font-family:"DM Mono",monospace;color:var(--ink-soft);width:26px;text-align:center}
+.recon .txt{padding-left:6px}
+.recon .val{font-family:"DM Mono",monospace;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:22px}
+.recon .r.tot>*{border-bottom:none;border-top:2px solid var(--gold);padding-top:12px;font-weight:600}
+.recon .r.tot .val{color:var(--gold);font-size:1.05rem}
+.recon .r.head>*{border-bottom:1px solid var(--line);font-weight:600}
+.recon small{display:block;color:var(--ink-soft);font-size:.75rem;margin-top:2px;line-height:1.4}
+.buckets{margin-top:18px;font-size:.8rem;color:var(--ink-soft)}
+.buckets .bt{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
+.buckets ul{margin:0;padding-left:18px}
+.buckets li{padding:2px 0}
+.entrada .fech{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-soft);line-height:1.6;max-width:74ch}
+.entrada .fech b{color:var(--ink)}
+.busca{position:relative;margin-bottom:28px;max-width:420px}
+.busca input{width:100%;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font-family:"DM Sans",sans-serif;font-size:.95rem}
+.busca input:focus{outline:none;border-color:var(--gold)}
+.busca input::placeholder{color:var(--ink-soft)}
+
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.area{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 18px 16px;box-shadow:var(--shadow);cursor:pointer;transition:transform .18s,border-color .18s;display:flex;flex-direction:column;align-items:center;text-align:center}
+.area:hover{transform:translateY(-3px);border-color:var(--gold-soft)}
+.area.aberto{border-color:var(--gold)}
+
+.escudo{--frac:0;width:120px;height:120px;border-radius:50%;background:conic-gradient(var(--gold) calc(var(--frac)*1%), var(--ring-track) 0);padding:5px;display:grid;place-items:center;margin-bottom:14px}
+.escudo.g{width:184px;height:184px;padding:7px}
+.escudo .disco{width:100%;height:100%;border-radius:50%;overflow:hidden;background:var(--paper);display:grid;place-items:center;position:relative}
+.escudo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.escudo .sigla{position:relative;z-index:1;opacity:0;font-family:"DM Mono",monospace;font-weight:500;font-size:.78rem;letter-spacing:.05em;color:var(--ink);background:color-mix(in srgb, var(--paper) 82%, transparent);padding:3px 9px;border-radius:7px}
+.escudo .disco.faltando .sigla{opacity:1}
+
+.nome{font-family:"Fraunces",serif;font-weight:500;font-size:1.12rem;margin:0 0 2px;line-height:1.15}
+.cod-lab{font-family:"DM Mono",monospace;font-size:.68rem;letter-spacing:.18em;color:var(--ink-soft);text-transform:uppercase;margin-bottom:12px}
+.contagens{display:flex;gap:22px;justify-content:center;width:100%;padding-top:12px;border-top:1px solid var(--line)}
+.contagens .bloco{display:flex;flex-direction:column;align-items:center}
+.contagens .n{font-family:"DM Mono",monospace;font-size:1.35rem;font-weight:500;line-height:1}
+.contagens .bloco.end .n{color:var(--gold)}
+.contagens .c{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-top:4px}
+
+.lista{grid-column:1/-1;background:var(--surface);border:1px solid var(--gold-soft);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+.lista .top{display:flex;gap:20px;align-items:center;margin-bottom:18px;flex-wrap:wrap}
+.lista h3{font-family:"Fraunces",serif;font-weight:500;margin:0;font-size:1.5rem}
+.lista h3 .en{font-family:"DM Sans",sans-serif;font-weight:400;font-style:italic;font-size:.95rem;color:var(--ink-soft);margin-left:8px}
+.lista .meta{font-family:"DM Mono",monospace;font-size:.74rem;color:var(--ink-soft);margin-top:4px}
+.lista .obs{font-size:.8rem;color:var(--ink-soft);font-style:italic;margin-top:2px}
+.spp{columns:2;column-gap:34px;margin:0;padding:0;list-style:none}
+@media(max-width:640px){.spp{columns:1}}
+.spp li{break-inside:avoid;padding:5px 0;font-size:.92rem;display:flex;gap:9px;align-items:baseline;line-height:1.35}
+.spp .marca{flex:0 0 auto;width:7px;height:7px;border-radius:50%;background:transparent;margin-top:7px;border:1px solid var(--line)}
+.spp li.endemica .marca{background:var(--gold);border-color:var(--gold)}
+.spp .bin{font-style:italic}
+.spp .aut{color:var(--ink-soft);font-size:.82rem;margin-left:5px}
+.refs{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.refs-lab{font-family:"DM Mono",monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:10px}
+.refs-list{margin:0;padding:0;list-style:none}
+.refs-list li{font-size:.82rem;line-height:1.42;color:var(--ink-soft);padding:4px 0 4px 15px;text-indent:-15px}
+.refs-esc{color:var(--gold)}
+.refs-nada{font-size:.85rem;color:var(--ink-soft);font-style:italic;margin:0}
+.refs-base{font-size:.82rem;line-height:1.42;color:var(--ink-soft);margin-top:8px;padding:8px 0 0 15px;text-indent:-15px;border-top:1px dotted var(--line)}
+.refs-list + .refs-base{margin-top:10px}
+.refs-base-lab{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;color:var(--gold);text-indent:0;display:inline}
+.legenda{margin-top:18px;font-family:"DM Mono",monospace;font-size:.72rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.legenda .marca{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block}
+.vazio{color:var(--ink-soft);font-style:italic;font-size:.9rem}
+
+.aviso{background:var(--surface);border:1px solid var(--gold-soft);border-radius:16px;padding:24px 26px;font-size:.95rem}
+.aviso code{font-family:"DM Mono",monospace;background:var(--paper);padding:2px 6px;border-radius:5px;font-size:.85em}
+.disclaimer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:.78rem;line-height:1.55;color:var(--ink-soft);max-width:80ch}
+.disclaimer p{margin:0 0 12px}
+.disclaimer p:last-child{margin-bottom:0}
+.disclaimer .dt{color:var(--ink);font-weight:600}
+footer{margin-top:18px;font-family:"DM Mono",monospace;font-size:.72rem;color:var(--ink-soft);line-height:1.7}
+footer a{color:var(--gold);text-decoration:none}
+footer .cite{font-family:"DM Sans",sans-serif;font-size:.82rem;line-height:1.6;margin-bottom:12px;max-width:70ch}
+footer .cite .cw{color:var(--ink);font-weight:700}
+footer .apoio{margin-bottom:12px;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <p class="eyebrow">Opiliones · checklists de distribuição</p>
+      <h1>Fauch<span class="erium">erium</span></h1>
+      <p class="sub">Checklists por área. Contagens de táxons terminais e de endêmicos calculadas a partir das listas.</p>
+    </div>
+    <button class="toggle" id="btnTema">Modo noite</button>
+  </header>
+
+  <div class="citebox" id="citebox"></div>
+
+  <details class="intro" id="intro" open>
+    <summary><span class="intro-t">Sobre o Faucherium</span><span class="intro-x">o que é isto</span></summary>
+    <div class="intro-body">
+      <p>Uma versão viva e continuamente atualizada dos checklists de Opiliones de
+      <b>Kury, Kury &amp; Ramos-Oliveira (2024)</b>, que cobrem todos os países do mundo.
+      Enquanto o artigo é um retrato fixo de 2024, o Faucherium acompanha o
+      <i>World Catalogue of Opiliones</i> (WCO): a cada revisão do catálogo, as listas por país
+      e por estado se atualizam aqui.</p>
+      <p>Além das checklists, oferece escudos heráldicos para cada área e um
+      <b>dendrograma de similaridade</b> que agrupa as faunas segundo a composição de espécies
+      compartilhadas.</p>
+    </div>
+  </details>
+
+  <!-- VISTA 1: entrada -->
+  <div id="vista-entrada">
+    <a class="dendrolink" href="dendro.html">
+      <svg class="ic" viewBox="0 0 44 44" fill="none" stroke="#4a7ba7" stroke-width="1.6" stroke-linecap="round">
+        <path d="M4 22 H14"/><path d="M14 10 V34"/>
+        <path d="M14 10 H24"/><path d="M24 5 V15"/><path d="M24 5 H36"/><path d="M24 15 H36"/>
+        <path d="M14 34 H24"/><path d="M24 29 V39"/><path d="M24 29 H36"/><path d="M24 39 H36"/>
+        <circle cx="37.5" cy="5" r="1.8" fill="#4a7ba7" stroke="none"/>
+        <circle cx="37.5" cy="15" r="1.8" fill="#a9782b" stroke="none"/>
+        <circle cx="37.5" cy="29" r="1.8" fill="#1f6f4e" stroke="none"/>
+        <circle cx="37.5" cy="39" r="1.8" fill="#b8622f" stroke="none"/>
+      </svg>
+      <div class="tx">
+        <div class="h">Quem se parece com quem</div>
+        <div class="d">Dendrograma de similaridade faunística entre as áreas. Sem lhes dizer o que é um continente,
+        as regiões biogeográficas de Wallace emergem sozinhas.</div>
+      </div>
+      <div class="go">ver análise →</div>
+    </a>
+    <div class="esq" id="esq"></div>
+    <div class="abas" id="abas"></div>
+    <div class="entrada" id="entrada"></div>
+  </div>
+
+  <!-- VISTA 2: um módulo -->
+  <div id="vista-modulo" style="display:none">
+    <button class="voltar" id="btnVoltar"><span class="seta">←</span> Todos os países e continentes</button>
+    <h2 class="tit-mod" id="titMod"></h2>
+    <div class="resumo" id="resumo"></div>
+    <div class="busca"><input type="text" id="busca" placeholder="Buscar área ou espécie..."></div>
+    <div class="grade" id="grade"></div>
+    <div class="nota" id="nota"></div>
+  </div>
+  <div class="disclaimer">
+    <p><span class="dt">About the shields.</span> The circular emblems used throughout Faucherium are visual mnemonic aids, intended solely to make each area easy to recognize at a glance. They are deliberately derived from national and regional symbols such as flags, coats of arms, seals and heraldic shields, in some cases favouring older or historical versions for the sake of clarity or distinctiveness. This resemblance is intentional: the emblems are meant to evoke each area's known symbols. They are not, however, reproductions of any official flag or emblem, nor do they carry any official, political or heraldic authority. Their selection is a practical and aesthetic choice by the author, and should not be read as a statement on the status, boundaries or symbols of any territory.</p>
+    <p><span class="dt">Sobre os escudos.</span> Os emblemas circulares usados no Faucherium são recursos mnemônicos visuais, com a única finalidade de tornar cada área reconhecível num relance. São deliberadamente derivados de símbolos nacionais e regionais, como bandeiras, brasões, selos e escudos heráldicos, às vezes privilegiando versões antigas ou históricas por clareza ou distinção. Essa semelhança é intencional: os emblemas querem evocar os símbolos conhecidos de cada área. Não são, porém, reproduções de nenhuma bandeira ou emblema oficial, nem possuem qualquer valor oficial, político ou heráldico. A escolha é prática e estética, feita pelo autor, e não deve ser lida como posição sobre o status, os limites ou os símbolos de qualquer território.</p>
+  </div>
+  <footer id="rodape"></footer>
+</div>
+
+<script>
+/* ===== Configuração de pastas e arquivos ===== */
+const JSON_URL      = "checkdrik.json";     // gerado por build_checkdrik.py
+const PASTA_SHIELDS = "shields";            // escudos originais em alta
+const PASTA_SMALL   = "small-shields";      // escudos reduzidos (usados na página)
+const EXT           = "png";
+const PLACEHOLDER   = "placeholder.png";    // fallback quando falta o escudo (na small-shields)
+const CHECK_URL     = "faucherium_refs.json"; // checklists relevantes por país (ISO alfa-3)
+
+/* Escudos das áreas especiais: cada país sem localidade fina ganhou o seu
+   assombro folclórico — são os táxons que rondam o país sem morada certa. */
+const FOLCLORE = {
+  BRA: {n:"Saci-Pererê",   d:"o assombro brasileiro: some e reaparece onde menos se espera"},
+  IDN: {n:"Pocong",        d:"o assombro indonésio: enrolado na mortalha, salta sem rumo"},
+  VEN: {n:"El Silbón",     d:"o assombro venezuelano: ouve-se o assobio, nunca se sabe de onde"},
+  USA: {n:"a águia",       d:"sem folclore à altura, o emblema nacional vestiu-se de espectro"},
+  GHO: {n:"o fantasma",    d:"nomes sem táxon e sem lugar, pairando sobre o catálogo"},
+};
+/* Os escudos têm o nome = código ISO da área (BR-RJ.png, ID-JB.png), igual ao TaxonWorks. */
+
+const grade  = document.getElementById('grade');
+const resumo = document.getElementById('resumo');
+const rodape = document.getElementById('rodape');
+const abas   = document.getElementById('abas');
+const inputBusca = document.getElementById('busca');
+let DADOS = null, MOD = null, abertoCod = null, CHECK = null;
+
+/* CACHE-BUSTING POR ARQUIVO. O navegador cacheia por URL: trocar o PNG no disco não
+   muda a URL, então ele serve a versão velha — e está certo, não tem como saber que
+   mudou. Uma versão global (?v=2 em tudo) resolveria, mas recarregaria TODOS os
+   escudos por causa de um. O build_checkdrik.py grava em DADOS.escudo_v o mtime de
+   cada PNG: quem não mudou mantém a mesma URL (fica em cache), só o que mudou ganha
+   URL nova. Sem esse mapa (JSON antigo), cai no comportamento de sempre. */
+const verEscudo = cod => (DADOS && DADOS.escudo_v && DADOS.escudo_v[cod]) || null;
+const urlEscudo = (pasta, cod) => {
+  const v = verEscudo(cod);
+  return `${encodeURI(pasta)}/${cod}.${EXT}` + (v ? `?v=${v}` : ``);
+};
+const localCod  = cod => cod.includes('-') ? cod.split('-').slice(1).join('-') : cod;  // BR-RJ->RJ, AGO->AGO
+
+// Escudo real -> placeholder.png (com o código por cima) -> só o código no disco.
+function fbEscudo(img){
+  const disco = img.closest('.disco');
+  if(!img.dataset.fb){
+    img.dataset.fb = '1';
+    disco.classList.add('faltando');
+    img.src = urlEscudo(PASTA_SMALL, PLACEHOLDER.replace(/\.[^.]+$/, ''));
+  } else {
+    img.style.display = 'none';
+  }
+}
+
+function contar(a){
+  const t = a.especies.length, e = a.especies.filter(s=>s.e).length;
+  return {t, e, frac: t ? Math.round(e/t*100) : 0};
+}
+
+function escudoHTML(a, grande){
+  let {frac} = contar(a);
+  if(a.resto || a.fantasma) frac = 0;      // sem anel: endemismo não se aplica
+  return `<div class="escudo${grande?' g':''}" style="--frac:${frac}">
+      <div class="disco">
+        <img src="${urlEscudo(PASTA_SMALL, a.cod)}" alt="Escudo ${a.nome}" loading="lazy"
+             onerror="fbEscudo(this)">
+        <span class="sigla">${a.cod}</span>
+      </div></div>`;
+}
+
+function cardHTML(a){
+  const {t, e} = contar(a);
+  if(a.resto || a.fantasma){
+    const f = FOLCLORE[a.cod];
+    return `<div class="area especial" data-cod="${a.cod}">
+      ${escudoHTML(a,false)}
+      <p class="nome">${a.nome}</p>
+      <p class="cod-lab">${a.cod}</p>
+      ${f?`<p class="folc"><b>${f.n}</b> — ${f.d}</p>`:''}
+      <div class="contagens">
+        <div class="bloco"><span class="n">${t}</span><span class="c">táxons</span></div>
+      </div></div>`;
+  }
+  return `<div class="area" data-cod="${a.cod}">
+      ${escudoHTML(a,false)}
+      <p class="nome">${a.nome}</p>
+      <p class="cod-lab">${localCod(a.cod)}</p>
+      <div class="contagens">
+        <div class="bloco"><span class="n">${t}</span><span class="c">espécies</span></div>
+        <div class="bloco end"><span class="n">${e}</span><span class="c">endêmicas</span></div>
+      </div></div>`;
+}
+
+/* Bloco de checklists relevantes no fim da lista de spp.
+   Cards de país (a.cod = ISO alfa-3) casam com CHECK.countries.
+   Cards subnacionais (BR-RJ, ID-JB...) casam por prefixo alfa-2 com
+   CHECK.subnational. Sem correspondência -> não renderiza nada. */
+function refsHTML(a){
+  if(!CHECK) return "";
+  const E = s => (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const cita = k=>{
+    const r = (CHECK.references && CHECK.references[k]) || {};
+    return r.citation || [r.author, r.year].filter(Boolean).join(" ") || k;
+  };
+  const wb = CHECK.worldwideBaseline;
+  const baseKey = wb && wb.refKey;
+  let lista = [];
+  if(a.cod && a.cod.includes("-")){                 // card subnacional
+    const sub = CHECK.subnational && CHECK.subnational[a.cod.split("-")[0]];
+    lista = (sub && sub.checklists) || [];
+  } else {                                          // card de país
+    const info = CHECK.countries && CHECK.countries[a.cod];
+    lista = (info && info.checklists) || [];
+  }
+  // não repetir a baseline na lista específica (ela sai só como "Cobertura mundial")
+  if(baseKey) lista = lista.filter(c => c.refKey !== baseKey);
+  const linha = c=>{
+    const esc = c.scope ? ` <span class="refs-esc">(${E(c.scope)})</span>` : "";
+    return `<li>${E(cita(c.refKey))}${esc}</li>`;
+  };
+  // linha da baseline mundial (Kury et al. 2024): sempre presente em todo card
+  const baseHTML = wb
+    ? `<div class="refs-base"><span class="refs-base-lab">${E(wb.label || "Cobertura mundial")}:</span> ${E(cita(wb.refKey))}</div>`
+    : "";
+  const espec = lista.length
+    ? `<ul class="refs-list">${lista.map(linha).join("")}</ul>`
+    : "";
+  return `<div class="refs"><div class="refs-lab">Checklists relevantes</div>${espec}${baseHTML}</div>`;
+}
+
+function listaHTML(a){
+  const {t, e, frac} = contar(a);
+  if(a.resto || a.fantasma){
+    const itens = a.especies.map(s=>`<li><span class="marca"></span>
+       <span><span class="bin">${s.n}</span>${s.a?`<span class="aut">${s.a}</span>`:''}</span></li>`).join('');
+    const cab = a.fantasma
+      ? `<p class="meta">${t} táxons terminais · sem procedência conhecida</p>
+         <p class="obs"><i>Nomina dubia</i>: nomes válidos que não se pode atribuir a nenhum táxon nem a nenhum lugar.
+         Não entram em contagem geográfica alguma.</p>`
+      : `<p class="meta">${t} táxons terminais · sem ${MOD.nivel_local} atribuído</p>
+         <p class="obs">Ocorrem neste país, mas o registro não permite dizer em qual ${MOD.nivel_local}.
+         Entram na contagem do país e no endemismo do país, mas não contam como endêmicos de nenhum ${MOD.nivel_local}.</p>`;
+    const f = FOLCLORE[a.cod];
+    return `<div class="lista">
+      <div class="top">${escudoHTML(a,true)}<div><h3>${a.nome}</h3>${cab}
+        ${f?`<p class="folc-l">Escudo: <b>${f.n}</b> — ${f.d}.</p>`:''}
+      </div></div>
+      <ul class="spp">${itens}</ul>${refsHTML(a)}</div>`;
+  }
+  const itens = a.especies.length
+    ? a.especies.map(s=>`<li class="${s.e?'endemica':''}"><span class="marca"></span>
+         <span><span class="bin">${s.n}</span>${s.a?`<span class="aut">${s.a}</span>`:''}</span></li>`).join('')
+    : `<li class="vazio">Lista ainda não preenchida.</li>`;
+  return `<div class="lista">
+      <div class="top">
+        ${escudoHTML(a,true)}
+        <div><h3>${a.nome}${a.en?` <span class="en">${a.en}</span>`:''}</h3>
+          <p class="meta">${t} táxons terminais · ${e} endêmicos deste ${MOD.nivel_local||"área"} · ${frac}% de endemismo</p>
+          ${a.obs?`<p class="obs">${a.obs}</p>`:''}
+        </div>
+      </div>
+      <ul class="spp">${itens}</ul>
+      <div class="legenda"><span class="marca"></span> táxon endêmico deste ${MOD.nivel_local||"área"} (não ocorre em nenhum outro)</div>
+      ${refsHTML(a)}
+    </div>`;
+}
+
+function render(){
+  const f = inputBusca.value.trim().toLowerCase();
+  const ordenadas = MOD.areas.slice().sort((x,y)=>((x.resto||x.fantasma)?1:0)-((y.resto||y.fantasma)?1:0));
+  const areas = f ? ordenadas.filter(a=>
+        a.nome.toLowerCase().includes(f) || a.cod.toLowerCase().includes(f) ||
+        a.especies.some(s=>s.n.toLowerCase().includes(f))) : ordenadas;
+  let html = "";
+  if(!f && MOD.detalhados && MOD.detalhados.length){
+    const bts = MOD.detalhados.map(x=>
+      `<button data-ir="${x.id}">${x.nome} <span class="qt">${x.spp} táxons · ${x.areas} áreas</span></button>`).join('');
+    html += `<div class="remiss">
+       <div class="rt">Listados à parte</div>
+       <p>${MOD.detalhados.length>1?'Estes países estão':'Este país está'} detalhado${MOD.detalhados.length>1?'s':''} por
+       ${MOD.detalhados[0].id==='id'?'província':'estado'}, em aba própria, e por isso não aparece${MOD.detalhados.length>1?'m':''}
+       como card aqui. <b>Seus táxons contam nos números deste continente</b> — o total acima já os inclui.</p>
+       <div class="links">${bts}</div></div>`;
+  }
+  areas.forEach(a=>{ html += cardHTML(a); if(a.cod===abertoCod) html += listaHTML(a); });
+  grade.innerHTML = html || `<p class="vazio">Nenhum resultado.</p>`;
+  grade.querySelectorAll('.remiss button').forEach(b=>
+    b.addEventListener('click', ()=>abrirModulo(b.dataset.ir)));
+  document.querySelectorAll('.area').forEach(c=>{
+    if(c.dataset.cod===abertoCod) c.classList.add('aberto');
+    c.addEventListener('click',()=>{
+      abertoCod = (abertoCod===c.dataset.cod)?null:c.dataset.cod;
+      render();
+    });
+  });
+}
+
+function renderEntrada(){
+  const c = DADOS.conciliacao;
+  if(!c){ document.getElementById('entrada').style.display='none'; return; }
+  const nf = n => n.toLocaleString('pt-BR');
+  const baldes = Object.entries(c.sem_localidade_detalhe||{})
+    .sort((a,b)=>b[1]-a[1])
+    .map(([k,v])=>`<li><b>${v}</b> — ${k.replace(', without further locality data','')} <i>(sem localidade mais fina)</i></li>`)
+    .join('');
+
+  document.getElementById('entrada').innerHTML = `
+    <h2>De onde vêm os números</h2>
+    <p class="lead">Escolha acima um país detalhado ou um continente. O Faucherium conta <b>táxons terminais com distribuição atribuível a uma área</b>. Isso é menos
+    do que o total de táxons do catálogo, e a diferença não é erro: é o preço de exigir que cada táxon seja <b>vivente</b>
+    e tenha um lugar no mapa atual. Abaixo, a conta completa, do catálogo até esta página.</p>
+
+    <div class="recon">
+      <div class="r head"><div class="sig"></div><div class="txt">Táxons terminais no catálogo (TaxonWorks)
+        <small>a nomenclatura completa, como no Opilionomicon</small></div><div class="val">${nf(c.tw_total)}</div></div>
+
+      <div class="r"><div class="sig">−</div><div class="txt">Fósseis e táxons sem distribuição
+        <small>os fósseis são excluídos <b>na origem</b>, por decisão metodológica: não se atribui país moderno a um táxon do Oligoceno (ver nota abaixo). Somam-se a eles alguns táxons válidos sem qualquer registro geográfico</small></div><div class="val">${nf(c.fora_do_zlist)}</div></div>
+
+      <div class="r"><div class="sig">=</div><div class="txt">Táxons <b>viventes</b> com algum registro
+        <small>a base bruta das checklists</small></div><div class="val">${nf(c.zlist)}</div></div>
+
+      <div class="r"><div class="sig">−</div><div class="txt"><i>Nomina dubia</i>
+        <small>nomes duvidosos, sem procedência confiável — não pertencem a país nenhum. Estão visíveis na aba <b>Fantasma</b>, mas fora de toda contagem geográfica</small></div><div class="val">${nf(c.nomina_dubia)}</div></div>
+
+      <div class="r"><div class="sig">−</div><div class="txt">Sem localidade atribuível a uma área
+        <small>o registro existe, mas não permite dizer o país ou o estado (ver abaixo)</small></div><div class="val">${nf(c.sem_localidade)}</div></div>
+
+      <div class="r tot"><div class="sig">=</div><div class="txt">Contados no Faucherium
+        <small>táxons terminais mapeados em ao menos uma área</small></div><div class="val">${nf(c.checkdrik)}</div></div>
+    </div>
+
+    <div class="buckets">
+      <div class="bt">Os táxons sem localidade atribuível</div>
+      <ul>${baldes}</ul>
+      <p style="margin:9px 0 0">Nestes casos simplesmente <b>não se sabe</b> a unidade política. Um táxon rotulado
+      apenas como «Bornéu» pode estar na Indonésia, na Malásia ou em Brunei — atribuí-lo a um país seria inventar dado.
+      Já os táxons de um país detalhado sem estado conhecido (Brasil, Indonésia, USA, Venezuela) <b>não se perdem</b>:
+      aparecem no último card da aba daquele país. Só ficam de fora os que não pertencem a país algum determinável.</p>
+    </div>
+
+    <div class="buckets" style="margin-top:20px">
+      <div class="bt">Por que os fósseis ficam de fora</div>
+      <p style="margin:0">Esta é uma checklist de <b>táxons viventes</b>, organizada por unidades políticas atuais.
+      Um fóssil não pode ser atribuído a um país moderno sem anacronismo: a Polônia do Oligoceno não é a Polônia de hoje,
+      e as fronteiras que estruturam esta página não existiam quando aqueles animais viveram. Por isso os fósseis são
+      cortados <b>na origem</b>, ao gerar as listas, e não aparecem em contagem alguma aqui — nem como táxons, nem como
+      endêmicos. Eles continuam, é claro, no catálogo nomenclatural.</p>
+    </div>
+
+    <div class="fech">
+      <b>Em resumo:</b> se você comparar o Faucherium com o catálogo e os números não baterem, é isto.
+      O catálogo responde «que táxons existem?»; o Faucherium responde «que táxons sabemos onde vivem?».
+      São perguntas diferentes, e a segunda tem sempre a resposta menor.
+    </div>`;
+}
+
+function renderCite(){
+  const acesso = new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  document.getElementById('citebox').innerHTML =
+    `<div class="ct">Como citar · How to cite</div>
+     <div class="cbody">Kury, A.B., Kury, I.S. &amp; Ramos-Oliveira, A.B. (2026) <i>Faucherium 1.0: distributional checklists of Opiliones for the countries and states of the world.</i> Museu Nacional/UFRJ, Rio de Janeiro. Available from <a href="https://wcolite.com/faucherium/">https://wcolite.com/faucherium/</a> (accessed on ${acesso}).</div>
+     <div class="csrc">Dados de distribuição derivados do World Catalogue of Opiliones (WCO). · Apoio: CNPq e FAPERJ.</div>
+     <div class="csrc" style="margin-top:8px;opacity:.85"><i>Faucherium</i>, do francês <i>faucher</i> (ceifar), latinizado; alusão aos <i>faucheux</i>, nome vernáculo dos opiliões. · Desenvolvido de 2025 a 2026 sob o nome provisório <i>Checkdrik</i> (versões 0.x).</div>`;
+}
+
+function renderNota(){
+  if(MOD.id==='ea'){
+    document.getElementById('nota').innerHTML =
+      `<div class="nt">Por que a Eurásia é um caso à parte</div>
+       <p>Rússia e Turquia não cabem inteiras em nenhum continente. No esquema <b>Kury et al. 2024</b>, em vez de forçá-las
+       a um lado, elas formam uma categoria própria — e é isso que você está vendo.</p>
+       <p><b>O endemismo baixo aqui é esperado, e é um artefato da categoria, não um fato biológico.</b> Um táxon que
+       vive na Turquia e na Grécia não é endêmico da Eurásia (ocorre na Europa) nem endêmico da Europa (ocorre na
+       Eurásia). Ao separar estes dois países, deprime-se o endemismo dos três blocos ao mesmo tempo.</p>
+       <div class="ex">Território e fauna discordam: a <b>Rússia</b> compartilha 52 táxons com a Ásia e 26 com a Europa
+       — puxa para o oriente. A <b>Turquia</b>, ao contrário, compartilha 38 com a Ásia e 47 com a Europa, embora ~97%
+       de seu território seja anatoliano. Não há critério que satisfaça os dois ao mesmo tempo.</div>
+       <p class="cav">Na página de entrada há um seletor com as três leituras possíveis. Nenhuma é «a certa»: cada uma
+       compra coerência num lugar pagando com incoerência noutro. O que se pode fazer é declarar qual se usou.</p>`;
+    return;
+  }
+  if(MOD.id==='gh'){
+    document.getElementById('nota').innerHTML =
+      `<div class="nt">O que é o Fantasma</div>
+       <p>Este não é um continente. É o <b>limbo</b> onde ficam as <i>nomina dubia</i>: nomes disponíveis,
+       formalmente publicados, cuja identidade ou procedência não se pode estabelecer. O tipo se perdeu, a
+       descrição é insuficiente, a etiqueta não diz de onde veio — e o nome fica pairando, sem táxon e sem lugar.</p>
+       <p>Eles existem na nomenclatura e por isso estão aqui, visíveis. Mas <b>não entram em nenhuma contagem
+       geográfica</b>: não somam a país, continente ou estado algum, e não podem ser endêmicos de coisa nenhuma,
+       porque endemismo exige um lugar de onde não se sair, e estes não têm lugar.</p>
+       <div class="ex">São ${MOD.spp} táxons. Ressuscitá-los depende de reencontrar material-tipo ou de um
+       trabalho de revisão que os sinonimize. Até lá, assombram o catálogo.</div>
+
+       <p style="margin-top:14px"><b>Sobre os escudos assombrados.</b> As áreas sem localidade fina — aqui e no
+       último card de cada país detalhado — não têm bandeira que as represente, porque não são um lugar. Ganharam,
+       em vez disso, o fantasma folclórico do país que rondam: o <b>Saci-Pererê</b> no Brasil, o <b>Pocong</b> na
+       Indonésia, <b>El Silbón</b> na Venezuela, e nos EUA, à falta de assombro equivalente, a própria águia
+       vestida de espectro. São táxons que pertencem ao país sem ter morada certa dentro dele — e é exatamente
+       isso que um assombro é.</p>`;
+    return;
+  }
+  const cont = !['br','id','us','ve'].includes(MOD.id);
+  const nivel = MOD.nivel_local || 'área';
+  const maior = cont ? 'continente' : 'país';
+  const escopo = cont ? 'do continente' : 'do país';
+  const ex = cont
+    ? `Um táxon que vive na França <i>e</i> na Espanha, e em nenhum outro lugar do mundo, é endêmico <b>do continente</b>, mas não é endêmico de um só país — por isso entra no primeiro número e não no segundo.`
+    : `Um táxon que vive em ${MOD.unidade==='estados'?'dois estados':'duas províncias'} deste país, e em nenhum outro lugar do mundo, é endêmico <b>do país</b>, mas não é endêmico de um só ${nivel} — por isso entra no primeiro número e não no segundo.`;
+  document.getElementById('nota').innerHTML =
+    `<div class="nt">O que exatamente está sendo contado</div>
+
+     <p><b>A unidade de contagem é o táxon terminal</b>, não a espécie. Um táxon terminal é o nome mais fino
+     da hierarquia que ocupa uma distribuição própria: uma <b>espécie monotípica</b> (sem subespécies descritas)
+     ou uma <b>subespécie</b> de uma espécie politípica.</p>
+
+     <p>Uma <b>espécie politípica</b> — aquela dividida em subespécies — <b>não é contada</b> aqui. Ela não é um
+     terminal: é o guarda-chuva que abriga suas subespécies, e são elas, e não ela, que aparecem nas listas e
+     entram nos números. Contar a espécie politípica <i>e</i> suas subespécies seria contar duas vezes.</p>
+
+     <div class="ex">Assim, <i>Leiobunum japonicum</i> não aparece como tal: aparecem os três terminais
+     <i>L. j. japonicum</i>, <i>L. j. taiwanum</i> e <i>L. j. uenoi</i>. Neste módulo há
+     <b>${MOD.spp}</b> terminais = <b>${MOD.monotipicas}</b> espécies monotípicas + <b>${MOD.subespecies}</b> subespécies,
+     estas últimas pertencentes a <b>${MOD.politipicas}</b> espécies politípicas.</div>
+
+     <div class="nt" style="margin-top:16px">Os dois números de endemismo</div>
+
+     <p>Endemismo depende do recorte geográfico adotado; sem dizer qual, a palavra não significa nada. Por isso
+     aqui há dois números, e ambos se referem sempre a <b>táxons terminais</b>:</p>
+
+     <p><b>Endêmicos ${escopo}</b> — terminais que não ocorrem em nenhum outro ${maior}. É o endemismo no nível maior.<br>
+     <b>Endêmicos de um só ${nivel}</b> — terminais restritos a um único ${nivel} dentro deste ${maior}. É o endemismo
+     no nível fino, e são estes que aparecem marcados (●) nas listas.</p>
+
+     <p>O segundo número é sempre menor ou igual ao primeiro: todo endêmico de um só ${nivel} é, por definição,
+     endêmico ${escopo}; o contrário não vale.</p>
+
+     <div class="ex">${ex}</div>
+
+     <p class="cav" style="border:none;padding-top:0;margin-top:10px"><b>O último card.</b> Alguns táxons ocorrem
+     neste país sem que se saiba em qual ${nivel}. Eles não somem: reúnem-se no card final, marcado com o fantasma
+     folclórico do país. Contam no total e no endemismo do país, mas nunca como endêmicos de um ${nivel}.</p>
+
+     ${(MOD.detalhados&&MOD.detalhados.length)?`
+     <p class="cav" style="border:none;padding-top:0;margin-top:10px"><b>Os países listados à parte.</b>
+     ${MOD.detalhados.map(x=>x.nome).join(' e ')} ${MOD.detalhados.length>1?'são detalhados':'é detalhado'} por
+     ${MOD.detalhados[0].id==='id'?'província':'estado'} numa aba própria, e por isso não ${MOD.detalhados.length>1?'aparecem':'aparece'}
+     como card nesta grade. Mas ${MOD.detalhados.length>1?'seus':'seu'} táxons <b>fazem parte deste continente</b> e
+     estão contados em todos os números acima. Por isso a soma dos cards visíveis (${MOD.spp_cards}) é menor que o
+     total do continente (${MOD.spp}): a diferença ${MOD.detalhados.length>1?'está nas abas':'está na aba'}
+     ${MOD.detalhados.map(x=>x.nome).join(' e ')}.</p>`:''}
+
+     <p class="cav">Uma ressalva: como a unidade é o terminal, duas subespécies irmãs restritas a
+     ${nivel}s diferentes contam como dois endêmicos, ainda que a espécie a que pertencem não seja
+     endêmica de nenhum deles. É a consequência esperada de contar terminais, e vale tê-la em mente ao
+     comparar estes números com os de trabalhos que contam espécies.</p>`;
+}
+
+function renderResumo(){
+  if(MOD.id==='gh'){
+    resumo.innerHTML =
+      `<div class="item"><div class="num">${MOD.spp}</div><div class="lab">táxons no limbo</div>
+         <div class="hint">nomes válidos, procedência desconhecida</div></div>
+       <div class="item"><div class="num alt">—</div><div class="lab">endemismo</div>
+         <div class="hint">não se aplica: sem localidade, não há do que ser endêmico</div></div>`;
+    return;
+  }
+  const rotuloArea = MOD.unidade || 'áreas';
+  const nivel = MOD.nivel_local || 'área';           // país / estado / província
+  const escopo = MOD.id.length===2 && !['br','id','us','ve'].includes(MOD.id)
+               ? 'do continente' : 'do país';
+  resumo.innerHTML =
+    `<div class="item"><div class="num">${MOD.areas.length + (MOD.detalhados?MOD.detalhados.length:0)}</div><div class="lab">${rotuloArea}</div>
+       ${(MOD.detalhados&&MOD.detalhados.length)?`<div class="hint">${MOD.areas.length} nos cards + ${MOD.detalhados.length} em aba própria</div>`:''}</div>
+     <div class="item"><div class="num">${MOD.spp}</div><div class="lab">táxons terminais</div>
+       <div class="hint">${MOD.monotipicas} spp. monotípicas + ${MOD.subespecies} subsp.${MOD.politipicas?` (de ${MOD.politipicas} spp. politípicas)`:''}${
+         (MOD.detalhados&&MOD.detalhados.length)?`<br><b>inclui</b> ${MOD.detalhados.map(x=>x.nome).join(' e ')}, em aba própria`:''}</div></div>
+     <div class="item"><div class="num">${MOD.end_global}</div><div class="lab">endêmicos ${escopo}</div>
+       <div class="hint">táxons terminais que não ocorrem em nenhum outro ${escopo==='do continente'?'continente':'país'}</div></div>
+     <div class="item"><div class="num alt">${MOD.end_local}</div><div class="lab">endêmicos de um só ${nivel}</div>
+       <div class="hint">táxons restritos a um único ${nivel} — os marcados (●) na lista</div></div>`;
+}
+
+
+/* ===================== Esquemas transcontinentais =====================
+   Rússia e Turquia não cabem inteiras em nenhum continente. Três leituras
+   defensáveis coexistem; o leitor escolhe. Os módulos afetados (Europa,
+   Ásia, Eurásia) são recalculados no cliente a partir de DADOS.esquemas.  */
+const ESQUEMAS = {
+  kury: {
+    nome:"Kury et al. 2024", sub:"Eurásia à parte",
+    rus:'ea', tur:'ea',
+    desc:"Rússia e Turquia formam uma categoria própria, a Eurásia — o esquema adotado no checklist mundial de Kury, Kury &amp; Oliveira (2024), a base de dados do Faucherium. Nenhuma das duas é forçada a um lado. Em troca, o endemismo da Eurásia fica artificialmente baixo, e Europa e Ásia perdem táxons que de fato ocorrem nelas."
+  },
+  territorio: {
+    nome:"Território", sub:"Rússia → Ásia, Turquia → Ásia",
+    rus:'as', tur:'as',
+    desc:"Decide cada país pela área de seu território. A Anatólia é ~97% da Turquia; a maior parte da Rússia está a leste dos Urais. Logo, ambas asiáticas. Coerente com a grade da página — mas contraria a fauna turca, mais europeia que asiática."
+  },
+  fauna: {
+    nome:"Fauna", sub:"Rússia → Ásia, Turquia → Europa",
+    rus:'as', tur:'eu',
+    desc:"Decide cada país pela afinidade faunística observada. A Rússia partilha mais táxons com a Ásia (52 contra 26); a Turquia, mais com a Europa (47 contra 38). É o critério mais relevante para um catálogo de distribuição — mas é circular: usa a fauna para definir a região cujo endemismo se vai medir."
+  },
+  eurasia: {
+    nome:"Eurásia única", sub:"Europa + Ásia fundidas",
+    rus:'eu', tur:'eu', funde:true,
+    desc:"Dissolve a fronteira dos Urais e trata a massa continental como uma só. Elimina o problema na raiz e produz endemismo alto (98%), ao custo de perder toda a resolução entre as faunas europeia e asiática, que são bem distintas."
+  }
+};
+let ESQ = 'fauna';
+
+function aplicarEsquema(id){
+  ESQ = id;
+  const E = DADOS.esquemas;
+  if(!E || !E.rus) return;
+  const cfgE = ESQUEMAS[id];
+  const base = DADOS.modulos_orig || (DADOS.modulos_orig = JSON.parse(JSON.stringify(DADOS.modulos)));
+  DADOS.modulos = JSON.parse(JSON.stringify(base));
+  const M = Object.fromEntries(DADOS.modulos.map(m=>[m.id,m]));
+
+  const rus = new Set(E.rus), tur = new Set(E.tur);
+  const uni = { eu:new Set(E.uni_eu), as:new Set(E.uni_as), ea:new Set() };
+
+  // aloca Rússia e Turquia conforme o esquema
+  const areasEA = M['ea'].areas;
+  const areaDe = c => areasEA.find(a=>a.cod===c);
+  const destino = {RUS:cfgE.rus, TUR:cfgE.tur};
+  [['RUS',rus],['TUR',tur]].forEach(([cod,set])=>{
+    const dst = destino[cod];
+    set.forEach(v=>uni[dst].add(v));
+    if(dst!=='ea'){ M[dst].areas = M[dst].areas.concat([areaDe(cod)]); }
+  });
+
+  let ativos;
+  if(cfgE.funde){
+    uni.eu = new Set([...uni.eu,...uni.as]);
+    M['eu'].nome='Eurásia';
+    M['eu'].areas = M['eu'].areas.concat(M['as'].areas);
+    M['eu'].detalhados = M['as'].detalhados||[];
+    M['as'].oculto=true; M['ea'].oculto=true;
+    ativos=['eu'];
+  } else if(cfgE.rus==='ea'||cfgE.tur==='ea'){
+    ativos=['eu','as','ea'];
+  } else {
+    M['ea'].oculto=true; ativos=['eu','as'];
+  }
+
+  // universo dos demais continentes
+  const outros=new Set();
+  DADOS.modulos.forEach(m=>{
+    if(['eu','as','ea','gh','id'].includes(m.id)) return;
+    m.areas.forEach(a=>a.especies.forEach(s=>outros.add(s.n)));
+  });
+
+  ativos.forEach(cid=>{
+    const m=M[cid]; m.oculto=false;
+    const u=uni[cid];
+    const fora=new Set(outros);
+    ativos.forEach(c2=>{ if(c2!==cid) uni[c2].forEach(v=>fora.add(v)); });
+    m.spp=u.size;
+    let end=0; u.forEach(v=>{ if(!fora.has(v)) end++; });
+    m.end_global=end;
+    let sub=0; const pol=new Set();
+    u.forEach(n=>{
+      const w=n.replace(/\s*\([^)]*\)\s*/,' ').trim().split(/\s+/);
+      if(w.length>2){ sub++; pol.add(w[0]+' '+w[1]); }
+    });
+    m.subespecies=sub; m.monotipicas=u.size-sub; m.politipicas=pol.size;
+    m.spp_cards=new Set(m.areas.flatMap(a=>a.especies.map(s=>s.n))).size;
+    // endêmicos de um só país
+    let n=m.areas.filter(a=>!a.resto).reduce((k,a)=>k+a.especies.filter(s=>s.e).length,0);
+    (m.detalhados||[]).forEach(x=>{
+      const sd=new Set(M[x.id].areas.flatMap(a=>a.especies.map(s=>s.n)));
+      sd.forEach(v=>{ if(!fora.has(v)) n++; });
+    });
+    m.end_local=n;
+  });
+
+  DADOS.modulos = DADOS.modulos.filter(m=>!m.oculto);
+  renderEsq(); renderAbas();
+}
+
+function renderEsq(){
+  const E = DADOS.esquemas;
+  if(!E || !E.rus){ document.getElementById('esq').style.display='none'; return; }
+  const opts = Object.entries(ESQUEMAS).map(([k,v])=>
+    `<button class="opt${k===ESQ?' on':''}" data-esq="${k}">
+       <span class="on1">${v.nome}</span><span class="on2">${v.sub}</span></button>`).join('');
+
+  const P = E.perfil;
+  const painel = (cod,titulo)=>{
+    const p = P[cod]; if(!p) return '';
+    const max = Math.max(...p.vizinhos.map(v=>v.n));
+    const tot = p.europa + p.asia;
+    const pe = tot? Math.round(100*p.europa/tot):50;
+    const vz = p.vizinhos.map(v=>`
+      <li><div class="vn"><i class="lado ${v.lado}"></i><span>${v.nome}</span></div>
+          <div class="barra"><i class="bb ${v.lado}" style="width:${Math.round(46*v.n/max)}px"></i>${v.n}</div></li>`).join('');
+    return `<div class="pais">
+      <div class="pn">${titulo}</div>
+      <div class="pm">${p.total} táxons · ${p.exclusivos} exclusivos</div>
+      <div class="bal">
+        <div class="beu" style="width:${pe}%">${pe>16?`Europa ${p.europa}`:''}</div>
+        <div class="bas" style="width:${100-pe}%">${(100-pe)>16?`Ásia ${p.asia}`:''}</div>
+      </div>
+      <div class="ball"><span>← afinidade europeia</span><span>índice ${p.indice_eu}% EU</span><span>asiática →</span></div>
+      <ul class="vz">${vz}</ul></div>`;
+  };
+
+  document.getElementById('esq').innerHTML =
+    `<div class="et">Rússia e Turquia · escolha o esquema</div>
+     <p class="ed">As duas ficam a cavalo entre a Europa e a Ásia, e cada critério as resolve de um jeito.
+     Em vez de arbitrar em silêncio, o Faucherium oferece as leituras defensáveis — os números de Europa, Ásia e
+     Eurásia mudam conforme a sua escolha.</p>
+     <div class="opts">${opts}</div>
+     <p class="trans">${ESQUEMAS[ESQ].desc}</p>
+     <div class="afin">
+       ${painel('tur','Turquia')}
+       ${painel('rus','Rússia')}
+     </div>
+     <p class="fonte-esq" style="font-family:'DM Mono',monospace;font-size:.68rem;color:var(--ink-soft);margin-top:16px;line-height:1.55;opacity:.85">
+       O esquema <b>Kury et al. 2024</b> refere-se a: Kury, A.B., Kury, I.S. &amp; Oliveira, A.B.R. de (2024)
+       Checklists of extant harvestmen (Arachnida: Opiliones) species for all the countries of the world.
+       <i>Zootaxa</i>, 5515(1), 1–162. <a href="https://doi.org/10.11646/zootaxa.5515.1.1" style="color:var(--gold)">doi.org/10.11646/zootaxa.5515.1.1</a></p>
+     <p class="trans" style="font-style:normal;margin-top:12px">Os táxons compartilhados com cada vizinho mostram por que
+     não há resposta única. A <b>Turquia</b> é uma dobradiça: seus vizinhos mais próximos faunisticamente são a Bulgária
+     e a Grécia, mas logo em seguida vem a Geórgia — e ~97% de seu território é asiático. A <b>Rússia</b> pende para o
+     oriente pela fauna e pelo território, mas partilha muito com toda a Europa oriental. Ambas são genuinamente mistas;
+     o que muda é o peso de cada lado.</p>`;
+  document.querySelectorAll('.esq .opt').forEach(b=>
+    b.addEventListener('click',()=>aplicarEsquema(b.dataset.esq)));
+}
+
+function renderAbas(){
+  const det = DADOS.modulos.filter(m=>['br','id','us','ve'].includes(m.id));
+  const con = DADOS.modulos.filter(m=>!['br','id','us','ve','gh'].includes(m.id));
+  const gho = DADOS.modulos.filter(m=>m.id==='gh');
+  const btn = m=>`<button class="aba${m.id==='gh'?' gh':''}" data-mod="${m.id}">${m.nome}</button>`;
+  abas.innerHTML =
+    `<div class="grupo">Países detalhados por estado ou província</div>
+     ${det.map(btn).join('')}
+     <div class="grupo">Continentes — cada card é um país</div>
+     ${con.map(btn).join('')}
+     ${gho.length?`<div class="grupo">Fora da geografia</div>${gho.map(btn).join('')}`:''}`;
+  abas.querySelectorAll('.aba').forEach(b=>b.addEventListener('click',()=>abrirModulo(b.dataset.mod)));
+}
+
+function abrirModulo(id){
+  MOD = DADOS.modulos.find(m=>m.id===id);
+  abertoCod = null; inputBusca.value = "";
+  document.getElementById('vista-entrada').style.display='none';
+  document.getElementById('vista-modulo').style.display='';
+  document.getElementById('titMod').innerHTML =
+    MOD.id==='gh'
+      ? `Fantasma <span class="cod">nomina dubia</span>`
+      : `${MOD.nome} <span class="cod">${MOD.areas.length + (MOD.detalhados?MOD.detalhados.length:0)} ${MOD.unidade}</span>`;
+  renderResumo(); renderNota(); render();
+  window.scrollTo({top:0, behavior:'instant'});
+}
+
+function voltarEntrada(){
+  document.getElementById('vista-modulo').style.display='none';
+  document.getElementById('vista-entrada').style.display='';
+  window.scrollTo({top:0, behavior:'instant'});
+}
+
+function renderRodape(){
+  const d = DADOS.atualizado
+    ? new Date(DADOS.atualizado+"T00:00:00").toLocaleDateString('pt-BR',{day:'2-digit',month:'long',year:'numeric'})
+    : "";
+  rodape.innerHTML =
+    `A. B. Kury — Museu Nacional / UFRJ · atualizado em ${d} · <a href="https://wcolite.com">wcolite.com</a>`;
+}
+
+document.getElementById('btnVoltar').addEventListener('click', voltarEntrada);
+inputBusca.addEventListener('input', render);
+document.getElementById('btnTema').addEventListener('click', ()=>{
+  const h=document.documentElement, noite=h.getAttribute('data-tema')==='noite';
+  h.setAttribute('data-tema', noite?'':'noite');
+  document.getElementById('btnTema').textContent = noite?'Modo noite':'Modo dia';
+});
+
+renderCite();
+/* Carrega as checklists relevantes em paralelo. É opcional: se faltar o arquivo,
+   CHECK fica null e o app segue igual, só sem o bloco de refs. */
+fetch(CHECK_URL)
+  .then(r=>r.ok?r.json():null)
+  .then(d=>{ CHECK=d; if(abertoCod) render(); })
+  .catch(()=>{ CHECK=null; });
+fetch(JSON_URL)
+  .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d=>{
+    DADOS=d;
+    renderEntrada(); aplicarEsquema('fauna'); renderRodape();
+  })
+  .catch(err=>{
+    grade.innerHTML =
+      `<div class="aviso"><b>Não consegui carregar <code>${JSON_URL}</code>.</b><br><br>
+       Isto é esperado se você abriu o arquivo direto do disco (<code>file://</code>).
+       Suba a página e o <code>checkdrik.json</code> para o servidor, ou rode um servidor local
+       (<code>python -m http.server</code>) na pasta. Detalhe: ${err.message}.</div>`;
+  });
+</script>
+</body>
+</html>
